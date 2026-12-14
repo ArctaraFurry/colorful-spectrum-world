@@ -1,0 +1,3107 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Colorful Spectrum World - 캐릭터 프로필 도감</title>
+        <!-- 기본 파비콘 (.ico) -->
+        <link rel="icon" href="AstralArchitect.ico" sizes="any" />
+
+        <!-- (선택) iOS·모바일 홈 화면 추가용 고해상도 아이콘 -->
+        <link rel="apple-touch-icon"
+            href="00_Unknown_AstralArchitect_아스트랄아키텍트.png" />
+        <style>
+        :root {
+            --bg-color: #14121d;
+            --card-bg: #1e1b2c;
+            --text-main: #f0edf6;
+            --text-sub: #b4adc4;
+            --accent: #a78bfa;
+        }
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #ff7eb3, #ff758c, #a78bfa, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        header p {
+            color: var(--text-sub);
+            font-size: 1.05rem;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(167, 139, 250, 0.2);
+        }
+        .card-img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            background-color: #2a263d;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .card-body {
+            padding: 22px;
+            flex-grow: 1;
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background-color: rgba(167, 139, 250, 0.18);
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+        .card-title {
+            font-size: 1.35rem;
+            margin: 0 0 12px;
+            color: #ffffff;
+        }
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.92rem;
+        }
+        .info-list li {
+            margin-bottom: 8px;
+            color: var(--text-sub);
+        }
+        .info-list strong {
+            color: var(--text-main);
+            margin-right: 6px;
+        }
+        .skill-box {
+            margin-top: 14px;
+            padding: 12px;
+            background-color: rgba(0, 0, 0, 0.25);
+            border-radius: 10px;
+            font-size: 0.88rem;
+            border-left: 3px solid var(--accent);
+        }
+    </style>
+    </head>
+    <body>
+
+        <header>
+            <h1>Colorful Spectrum World</h1>
+            <p>색채와 소리, 감정이 에너지가 되는 차원의 Colorful Spectrum World 캐릭터 프로필 도감</p>
+            <nav
+                style="margin-top: 25px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;">
+                <a href="index.html"
+                    style="padding: 9px 18px; border-radius: 25px; background: #a78bfa; color: #14121d; text-decoration: none; font-weight: 700; font-size: 0.9rem;">👤
+                    캐릭터 프로필</a>
+                <a
+                    href="E:\[개인]\[오너캐]\[자캐]\[HTML]\[Character world view information and settings]\[Colorful Spectrum World]\worldview.html"
+                    style="padding: 9px 18px; border-radius: 25px; background: rgba(255,255,255,0.1); color: #f0edf6; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.15);">🌐
+                    세계관 & 관계도</a>
+                <a
+                    href="E:\[개인]\[오너캐]\[자캐]\[HTML]\[Character world view information and settings]\[Colorful Spectrum World]\episode01.html"
+                    style="padding: 9px 18px; border-radius: 25px; background: rgba(255,255,255,0.1); color: #f0edf6; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.15);">📖
+                    제1화 대본</a>
+
+                <a
+                    href="E:\[개인]\[오너캐]\[자캐]\[HTML]\[Character world view information and settings]\[Colorful Spectrum World]\episode02.html"
+                    style="padding: 9px 18px; border-radius: 25px; background: rgba(255,255,255,0.1); color: #f0edf6; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.15);">📖
+                    제2화 대본</a>
+
+                <a
+                    href="E:\[개인]\[오너캐]\[자캐]\[HTML]\[Character world view information and settings]\[Colorful Spectrum World]\episode03.html"
+                    style="padding: 9px 18px; border-radius: 25px; background: rgba(255,255,255,0.1); color: #f0edf6; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.15);">📖
+                    제3화 대본</a>
+            </nav>
+
+        </header>
+
+        <main class="grid-container">
+            <!-- ??? -->
+            <article class="card">
+                <img src="00_Unknown_AstralArchitect_아스트랄아키텍트.png"
+                    alt="아스트랄아키텍트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.??? · 허공의 구름을 빚어 차원의 설계도를 그리는
+                        고독한 천공의 건축가</span>
+                    <h2 class="card-title">아스트랄 아키텍트 (Astral Architect)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 냉철하고 완벽주의적이며, 모든 현상을 기하학적
+                            질서로 해석하는 천재 설계자</li>
+                        <li><strong>좋아하는 것:</strong> 대칭 구조, 푸른 청사진, 고요한 성층권,
+                            정밀한 톱니</li>
+                        <li><strong>싫어하는 것:</strong> 불규칙한 변수, 무너진 균형, 소음과
+                            혼돈</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [에테르 블루프린트! (Aether Blueprint!)]:</strong>
+                        허공에 거대한 푸른 마법진을 전개하여 적의 공격 궤도를 재설계하고 공간 자체를 봉쇄합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 01 -->
+            <article class="card">
+                <img src="01_Citrus_시트러스.png" alt="시트러스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.01 · 에너지 전파자</span>
+                    <h2 class="card-title">시트러스 (Citrus)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 밝고 긍정적인 분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 오렌지 주스, 맑은 날 산책, 꼬리
+                            흔들기</li>
+                        <li><strong>싫어하는 것:</strong> 비 오는 날, 혼자 방에 갇혀 있기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [선샤인 버스트]:</strong> 하늘색 꼬리 방울을 흔들어 친구들의 지친
+                        체력과 기분을 회복시키는 치유 파동을 일으킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="card">
+                <img src="02_Volt_볼트.png" alt="볼트" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.02 · 사이버 악동</span>
+                    <h2 class="card-title">볼트 (Volt)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 호기심 넘치는 장난꾸러기</li>
+                        <li><strong>좋아하는 것:</strong> 네온사인, 정전기 장난, 밤샘 게임</li>
+                        <li><strong>싫어하는 것:</strong> 설교 듣기, 칙칙한 분위기, 물</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [네온 스파크]:</strong> 파란 뿔과 송곳니에서 전기 충격을 방출해 주변
+                        기기를 오작동시키거나 상대를 놀라게 합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="card">
+                <img src="03_Beat_비트.png" alt="비트" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.03 · 리듬 몽상가</span>
+                    <h2 class="card-title">비트 (Beat)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 반응이 한 박자 느린 감수성 몽상가</li>
+                        <li><strong>좋아하는 것:</strong> Lo-fi 음악, 무지개 구름 위 낮잠</li>
+                        <li><strong>싫어하는 것:</strong> 헤드셋 방전, 불협화음과 긁히는 소리</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [레인보우 웨이브]:</strong> 파란 헤드셋에서 무지갯빛 음파를 쏘아 올려
+                        듣는 사람들을 춤추게 하거나 잠들게 합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="card">
+                <img src="04_Echo_에코.png" alt="에코" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.04 · 4차원 천사</span>
+                    <h2 class="card-title">에코 (Echo)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 엉뚱하고 순수한 예측불허 캐릭터</li>
+                        <li><strong>좋아하는 것:</strong> 분신과 수다 떨기, 푹신한 베개</li>
+                        <li><strong>싫어하는 것:</strong> 심각하고 진지한 분위기, 규칙 외우기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [미러클 클론]:</strong> 머리 위 파란 링을 통과할 때마다 회색
+                        분신들을 수십 명씩 복제해 상대를 혼란에 빠뜨립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="card">
+                <img src="05_Geeks_긱스.png" alt="긱스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.05 · 괴짜 발명가</span>
+                    <h2 class="card-title">긱스 (Geek's)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 실패조차 즐기는 유쾌한 천재 연구원</li>
+                        <li><strong>좋아하는 것:</strong> 고철 부품, 무지개 사탕, 기계 설계</li>
+                        <li><strong>싫어하는 것:</strong> 평범한 발명품, 작업 중 방해받기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [카오스 가젯]:</strong> 하얀 외뿔에서 레이저를 쏘아 즉석에서 거대
+                        뿅망치나 방어막 같은 기상천외한 발명품을 소환합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="card">
+                <img src="06_Switch_스위치.png" alt="스위치" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.06 · 그림자 해결사</span>
+                    <h2 class="card-title">스위치 (Switch)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 말수가 적고 냉철하지만 동생을 아끼는 츤데레</li>
+                        <li><strong>좋아하는 것:</strong> 조용한 밤산책, 민트 사탕, 높은 곳</li>
+                        <li><strong>싫어하는 것:</strong> 시끄러운 소음, 예고 없는 파티, 불의</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이클립스 슬래시]:</strong> 빨강(공격)과 파랑(은신) 귀의 힘을
+                        전환하며 어둠의 궤적을 그려 순식간에 적을 제압합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 07 -->
+            <article class="card">
+                <img src="07_Cherry_체리.png" alt="체리" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.07 · 다정한 꼬마 악마</span>
+                    <h2 class="card-title">체리 (Cherry)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 무서운 악마인 척하지만 마음 약한 순둥이</li>
+                        <li><strong>좋아하는 것:</strong> 체리 파이, 칭찬받기, 눈썹 씰룩이기</li>
+                        <li><strong>싫어하는 것:</strong> 남을 괴롭히는 것, 공포 영화</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [퓨어 쉴드]:</strong> 빨간 뿔에서 따뜻한 빛의 장막을 펼쳐 친구들을
+                        위험으로부터 보호합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 08 -->
+            <article class="card">
+                <img src="08_Blip_블립.png" alt="블립" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.08 · 겁쟁이 수다쟁이</span>
+                    <h2 class="card-title">블립 (Blip)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 작은 소리에도 놀라지만 의리 있는 수다쟁이</li>
+                        <li><strong>좋아하는 것:</strong> 형(스위치)과 다니기, 담요 속</li>
+                        <li><strong>싫어하는 것:</strong> 귀신 이야기, 큰 소리, 어두운 골목</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [패닉 스크림]:</strong> 너무 놀라 입을 크게 벌리고 비명을 지르면
+                        강력한 음파가 발생해 장애물을 날려버립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 09 -->
+            <article class="card">
+                <img src="09_Mocha_모카.png" alt="모카" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.09 · 포커페이스 집사</span>
+                    <h2 class="card-title">모카 (Mocha)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 주황 눈썹의 각도로 감정을 전하는 섬세한 성격</li>
+                        <li><strong>좋아하는 것:</strong> 정리정돈, 오렌지 차, 조용한 오후</li>
+                        <li><strong>싫어하는 것:</strong> 어질러진 방, 감정적인 다툼</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [듀얼 밸런스]:</strong> 파랑과 주황의 에너지를 조절해 어지러워진
+                        공간을 순식간에 원상복구 시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="card">
+                <img src="10_Mystic_미스틱.png" alt="미스틱" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.10 · 오드아이 관찰자</span>
+                    <h2 class="card-title">미스틱 (Mystic)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 말수가 적고 상황을 꿰뚫어 보는 신비로운 현자</li>
+                        <li><strong>좋아하는 것:</strong> 별자리 관측, 붉은 석양, 퍼즐 맞추기</li>
+                        <li><strong>싫어하는 것:</strong> 거짓말, 자신의 속마음을 들키는 것</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오드아이 비전]:</strong> 왼쪽 회색 눈으로 과거를, 오른쪽 하늘색
+                        눈으로 잠시 뒤의 미래를 꿰뚫어 봅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 11 -->
+            <article class="card">
+                <img src="11_Nox_녹스.png" alt="녹스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.11 · 붉은 달의 관리자</span>
+                    <h2 class="card-title">녹스 (Nox)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평소엔 온화하지만 위기 시 묵직한 리더</li>
+                        <li><strong>좋아하는 것:</strong> 붉은 달, 허브티, 골동품 수집, 독서</li>
+                        <li><strong>싫어하는 것:</strong> 연구소 폭파 소동, 눈부신 형광 조명</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [크림슨 게이즈]:</strong> 붉은 눈동자가 빛나면 주변의 소란스러운
+                        에너지를 진정시키고 폭주하는 마법을 정지시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 12 -->
+            <article class="card">
+                <img src="12_Prism_프리즘.png" alt="프리즘" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.12 · 무지개 빛의 조율사</span>
+                    <h2 class="card-title">프리즘 (Prism)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 호기심이 많고 긍정적이며 통통 튀는 분위기
+                            메이커</li>
+                        <li><strong>좋아하는 것:</strong> 비 온 뒤 무지개, 투명한 유리구슬, 사탕,
+                            새로운 실험</li>
+                        <li><strong>싫어하는 것:</strong> 칙칙한 무채색, 지루한 대기 시간, 먹구름 낀
+                            날</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스펙트럼 브레이크]:</strong> 서로 다른 색의 오드아이가 반짝이며 빛을
+                        굴절시켜
+                        일곱 빛깔의 보호막을 생성하고 어둠의 기운을 정화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 13 -->
+            <article class="card">
+                <img src="13_Solaris_솔라리스.png" alt="솔라리스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.13 · 여명의 태양 수호자</span>
+                    <h2 class="card-title">솔라리스 (Solaris)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 열정적이고 정의감이 넘치며 약간 다혈질인 행동파</li>
+                        <li><strong>좋아하는 것:</strong> 일광욕, 매운 음식, 아침 산책,
+                            캠프파이어</li>
+                        <li><strong>싫어하는 것:</strong> 비 오는 날, 축축한 습기, 우유부단한
+                            태도</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [솔라 플레어]:</strong> 황금빛 눈동자에서 뜨거운 태양열을 방출하여
+                        얼어붙은 공간을 녹이고 어둠의 결계를 단숨에 불태웁니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 14 -->
+            <article class="card">
+                <img src="14_Glacia_글라시아.png" alt="글라시아" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.14 · 만년설의 서리 감시자</span>
+                    <h2 class="card-title">글라시아 (Glacia)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 과묵하고 냉정해 보이지만 속정이 깊은 츤데레</li>
+                        <li><strong>좋아하는 것:</strong> 눈 내리는 밤, 얼음 조각, 차가운 민트티,
+                            조용한 도서관</li>
+                        <li><strong>싫어하는 것:</strong> 한여름의 폭염, 솔라리스의 과도한 열기, 시끄러운
+                            소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [앱솔루트 제로]:</strong> 푸른 눈동자가 서늘하게 빛나면 주변의 열기를
+                        순식간에 빼앗아
+                        모든 움직임을 얼음 결정 속에 봉인합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 15 -->
+            <article class="card">
+                <img src="15_Sylva_실바.png" alt="실바" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.15 · 고대 숲의 생명 치유사</span>
+                    <h2 class="card-title">실바 (Sylva)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 느긋하고 평화주의자이며 작은 생명도 소중히 여기는
+                            다정함</li>
+                        <li><strong>좋아하는 것:</strong> 낮잠 자기, 흙냄새, 이슬 맺힌 풀잎, 동물들과
+                            대화하기</li>
+                        <li><strong>싫어하는 것:</strong> 산불, 무분별한 벌목, 매캐한 연기 냄새</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [에메랄드 블룸]:</strong> 연둣빛 눈동자가 반짝이면 메마른 땅에서도
+                        거대한 덩굴과 꽃이 피어나
+                        동료들의 상처를 치유하고 적의 발을 묶습니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 16 -->
+            <article class="card">
+                <img src="16_Volt_볼트.png" alt="볼트" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.16 · 천둥과 번개의 질주자</span>
+                    <h2 class="card-title">볼트 (Volt)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 에너지가 넘치고 참을성이 없으며 말보다 행동이 앞서는
+                            스피드광</li>
+                        <li><strong>좋아하는 것:</strong> 번개 치는 날, 달리기 시합, 탄산음료,
+                            전자기기</li>
+                        <li><strong>싫어하는 것:</strong> 정전, 느릿느릿한 설명, 고무장갑</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [라이트닝 대시]:</strong> 시안빛 눈동자에서 전류가 스파크를 튀기며
+                        빛의 속도로 이동해 적의 진영을 순식간에 교란합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 17 -->
+            <article class="card">
+                <img src="17_Astra_아스트라.png" alt="아스트라" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.17 · 은하수와 별빛의 관측자</span>
+                    <h2 class="card-title">아스트라 (Astra)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 몽상가 기질이 있고 신비로우며 미래를 내다보는 듯한
+                            통찰력 보유</li>
+                        <li><strong>좋아하는 것:</strong> 유성우 관측, 천체 망원경, 은하수 푸딩, 새벽
+                            공기</li>
+                        <li><strong>싫어하는 것:</strong> 도시의 네온사인(빛 공해), 현실적인
+                            잔소리</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [메테오 샤워]:</strong> 별빛을 머금은 눈동자가 반짝이면 하늘에서
+                        무수한 별똥별이 쏟아져
+                        광범위한 영역에 마법 피해를 입힙니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 18 -->
+            <article class="card">
+                <img src="18_Terra_테라.png" alt="테라" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.18 · 대지와 보석의 수호기사</span>
+                    <h2 class="card-title">테라 (Terra)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 묵직하고 신뢰감이 가며 한번 정한 약속은 끝까지 지키는
+                            원칙주의자</li>
+                        <li><strong>좋아하는 것:</strong> 원석 수집, 등산, 도자기 빚기, 든든한 한 끼
+                            식사</li>
+                        <li><strong>싫어하는 것:</strong> 지진, 가벼운 농담, 약속 시간을 어기는
+                            것</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [크리스탈 월]:</strong> 호박색 눈동자가 빛나면 땅속에서 거대한 수정
+                        암벽이 솟아올라
+                        아군을 완벽하게 보호하는 철벽 방어막을 형성합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 19 -->
+            <article class="card">
+                <img src="19_Zephyr_제피르.png" alt="제피르" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.19 · 자유로운 바람의 음유시인</span>
+                    <h2 class="card-title">제피르 (Zephyr)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 어디에도 얽매이지 않고 유쾌하며 장난기가 많은 자유로운
+                            영혼</li>
+                        <li><strong>좋아하는 것:</strong> 산들바람, 민들레 홀씨, 피리 불기, 높은 언덕
+                            오르기</li>
+                        <li><strong>싫어하는 것:</strong> 좁고 밀폐된 공간, 무거운 짐, 규칙에 얽매이는
+                            생활</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [게일 스톰]:</strong> 맑은 바람색 눈동자가 회전하면 거대한
+                        회오리바람이 일어나
+                        적들을 공중으로 띄워 무력화시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 20 -->
+            <article class="card">
+                <img src="20_Umbra_움브라.png" alt="움브라" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.20 · 심연과 그림자의 경계자</span>
+                    <h2 class="card-title">움브라 (Umbra)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 말수가 적고 미스터리하지만 11번 녹스와는 오랜 지기처럼
+                            통하는 사이</li>
+                        <li><strong>좋아하는 것:</strong> 월식, 그림자 놀이, 에스프레소, 고요한
+                            새벽</li>
+                        <li><strong>싫어하는 것:</strong> 13번 솔라리스의 눈부신 빛, 12번 프리즘의
+                            화려한 색채</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이클립스 베일]:</strong> 붉은 눈동자가 어둠 속에 떠오르면 모든 빛을
+                        삼키는 그림자 영역이 펼쳐져
+                        자신과 아군의 모습을 완벽히 은신시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 21 -->
+            <article class="card">
+                <img src="21_Chronos_크로노스.png" alt="크로노스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.21 · 영겁의 시계태엽 조율사</span>
+                    <h2 class="card-title">크로노스 (Chronos)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 1분 1초의 오차도 허용하지 않는 꼼꼼하고 침착한
+                            전략가</li>
+                        <li><strong>좋아하는 것:</strong> 앤티크 회중시계, 일기 쓰기, 모래시계, 정각에
+                            울리는 종소리</li>
+                        <li><strong>싫어하는 것:</strong> 지각, 고장 난 시계, 시간을 낭비하는
+                            행동</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [타임 스톱]:</strong> 양쪽의 오드아이 눈동자가 시계 바늘처럼 회전하면
+                        주변의 시간이 5초간 완전히 멈추어 위기를 돌파할 기회를 만듭니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 22 -->
+            <article class="card">
+                <img src="22_Hema_헤마.png" alt="헤마" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.22 · 생명의 불씨를 나눈 드래곤</span>
+                    <h2 class="card-title">헤마 (Hema)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 겉보기엔 듬직한 드래곤이지만 누구보다 마음이 따뜻하고
+                            용기 있는 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 생명 나눔 배지, 따뜻한 보리차, 푹신한 휴식,
+                            감사 편지</li>
+                        <li><strong>싫어하는 것:</strong> 주사 바늘 무서워하는 마음(하지만 꾹 참음!),
+                            편견과 망설임</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [라이프 링크 (Life Link)]:</strong> 황금빛 드래곤의 눈동자가
+                        따뜻하게 빛나면
+                        자신의 생명 에너지를 기적의 씨앗으로 나누어 누군가의 꺼져가던 불씨를 다시 환하게 피워냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 23 -->
+            <article class="card">
+                <img src="23_Aquaris_아쿠아리스.png" alt="아쿠아리스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.23 · 깊은 심해의 고요함을 품은 파도 수호자</span>
+                    <h2 class="card-title">아쿠아리스 (Aquaris)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평소엔 잔잔한 수면처럼 차분하고 사려 깊지만, 소중한
+                            존재가 위험에 처하면 거센 파도처럼 돌변하는 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 물거품, 심해의 고요한 음악, 투명한
+                            조약돌, 14번 글라시아와 얼음 놀이하기</li>
+                        <li><strong>싫어하는 것:</strong> 탁하게 오염된 물, 24번 이그니스의 뜨거운
+                            장난(만나면 수증기가 피어오름!)</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [어비스 웨이브 (Abyss Wave)]:</strong> 아쿠아마린 눈동자가
+                        영롱하게 빛나며 물결 모양의 뿔 끝에서 거대한 심해의 소용돌이를 일으켜 모든 혼란을 깨끗하게
+                        잠재웁니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 24 -->
+            <article class="card">
+                <img src="24_Ignis_이그니스.png" alt="이그니스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.24 · 뜨거운 마그마의 심장을 품은 화산의 아이</span>
+                    <h2 class="card-title">이그니스 (Ignis)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 넘치는 에너지를 주체하지 못하는 열정적인 장난꾸러기이자,
+                            추위에 떠는 친구들을 가장 먼저 녹여주는 다정한 분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 갓 구운 군고구마, 반짝이는 불꽃놀이, 18번
+                            테라의 따끈한 온천, 13번 솔라리스와 낮잠 자기</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅한 비 오는 날, 차가운 물벼락, 지루하게
+                            가만히 앉아 있기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [마그마 스파크 (Magma Spark)]:</strong> 골든 앰버 눈동자가
+                        타오르듯 빛나면 화산암 뿔의 갈라진 틈에서 황금빛 불씨가 뿜어져 나와 어둠과 냉기를 한순간에
+                        녹여버립니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 25 -->
+            <article class="card">
+                <img src="25_Spira_스피라.png" alt="스피라" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.25 · 상처를 딛고 맑은 숨결을 전하는 불굴의 수호자</span>
+                    <h2 class="card-title">스피라 (Spira)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 크고 작은 상처투성이지만 언제나 씩씩하게 웃으며, 아픈
+                            친구의 곁을 끝까지 지켜주는 단단하고 다정한 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 맑고 시원한 새벽 공기, 귀여운 캐릭터 반창고
+                            모으기, 22번 헤마의 따뜻한 응원, 15번 실바의 숲속 산책</li>
+                        <li><strong>싫어하는 것:</strong> 탁하고 매캐한 연기, 아픔을 혼자 꾹 참는 것,
+                            포기하려는 마음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [퓨어 브레스 (Pure Breath)]:</strong> 호박빛 눈동자가
+                        흔들림 없이 빛나면 산소마스크를 통해 정화된 푸른 숨결이 퍼져 나가 주변의 탁한 기운과 마음의
+                        상처까지 말끔히 어루만집니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 26 -->
+            <article class="card">
+                <img src="26_Mechano_메카노.png" alt="메카노" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.26 · 똑딱이는 태엽과 톱니바퀴로 미래를 조립하는 꼬마
+                        발명가</span>
+                    <h2 class="card-title">메카노 (Mechano)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 호기심이 넘쳐 무엇이든 분해하고 다시 조립해 보아야
+                            직성이 풀리는 엉뚱하고 성실한 공학자</li>
+                        <li><strong>좋아하는 것:</strong> 반짝이는 황동 태엽, 정밀 드라이버, 21번
+                            크로노스의 시계탑 청소하기, 25번 스피라의 산소마스크 업그레이드해주기</li>
+                        <li><strong>싫어하는 것:</strong> 톱니바퀴에 녹이 스는 습한 날씨, 나사 한 개가
+                            남는 미스터리, 설명서 없이 억지로 힘주기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [기어 오버드라이브 (Gear Overdrive)]:</strong> 에메랄드빛
+                        렌즈 눈동자가 초점을 맞추면 뿔에 달린 황동 톱니바퀴가 경쾌하게 맞물려 돌아가며 고장 난 사물과
+                        멈춰버린 상황의 엉킨 실타래를 완벽하게 수리합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 27 -->
+            <article class="card">
+                <img src="27_Melt_멜트.png" alt="멜트" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.27 · 불시착한 젤리 외계인</span>
+                    <h2 class="card-title">멜트 (Melt)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 지구 문물이 신기해서 뭐든 콕 찔러보고 맛보려는 천진난만
+                            엉뚱꾸러기</li>
+                        <li><strong>좋아하는 것:</strong> 탄산음료 톡 쏘는 소리, 젤리 곰, 편의점 신상
+                            과자, 뿅뿅거리는 오락실 게임</li>
+                        <li><strong>싫어하는 것:</strong> 뜨거운 햇볕(녹아버릴까 봐 무서움!), 딱딱한
+                            잔소리, 눅눅한 과자</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [슈가 멜팅 (Sugar Melting)]:</strong> 더듬이에서 달콤한
+                        전파가 뿜어져 나오면
+                        주변의 딱딱하고 무거운 분위기를 말랑말랑한 푸딩처럼 무장해제 시켜버립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 28 -->
+            <article class="card">
+                <img src="28_Rusty_러스티.png" alt="러스티" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.28 · 다락방의 태엽 고양이 정비사</span>
+                    <h2 class="card-title">러스티 (Rusty)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평소엔 귀찮아하며 툴툴대지만 망가진 물건을 보면 눈빛이
+                            돌변하는 츤데레 장인</li>
+                        <li><strong>좋아하는 것:</strong> 똑딱거리는 초침 소리, 몽키스패너, 진한
+                            블랙커피, 반짝이는 톱니바퀴</li>
+                        <li><strong>싫어하는 것:</strong> 녹스는 비 오는 날, 대충 고친 물건, 낮잠
+                            방해하기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오버클럭 태엽 (Overclock Gear)]:</strong> 황금 태엽을
+                        째깍째깍 끝까지 감아 돌리면
+                        멈춰버린 기계는 물론이고 방전된 사람의 의욕까지 풀충전으로 되살려냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 29 -->
+            <article class="card">
+                <img src="29_Lunatic_루나틱.png" alt="루나틱" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.29 · 새벽 3시의 잠꾸러기 유령 백작</span>
+                    <h2 class="card-title">루나틱 (Lunatic)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 카리스마 있는 척 망토를 휘날리지만 사실은 잠이 많아 늘
+                            꾸벅꾸벅 조는 허당 귀족</li>
+                        <li><strong>좋아하는 것:</strong> 보름달 뜬 밤, 푹신한 관(침대), 체리 주스,
+                            새벽 감성 플레이리스트</li>
+                        <li><strong>싫어하는 것:</strong> 눈부신 아침 햇살, 마늘 빵, 자명종 알람
+                            소리</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [미드나잇 자장가 (Midnight Lullaby)]:</strong> 보랏빛
+                        망토를 펄럭이며 달빛 가루를 흩뿌리면
+                        잡생각으로 잠 못 이루는 밤을 가장 달콤하고 깊은 꿀잠으로 바꿔줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 30 -->
+            <article class="card">
+                <img src="30_Crunch_크런치.png" alt="크런치" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.30 · 황야의 선인장 보안관</span>
+                    <h2 class="card-title">크런치 (Crunch)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 가시 돋친 말투로 퉁명스럽게 굴지만 약한 친구들은 끝까지
+                            지켜주는 의리파 보안관</li>
+                        <li><strong>좋아하는 것:</strong> 시원한 선인장 열매 주스, 보안관 별 배지, 서부
+                            영화 휘파람 소리, 일광욕</li>
+                        <li><strong>싫어하는 것:</strong> 가시 뽑으려는 손길, 비겁한 반칙, 물
+                            낭비</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [니들 쉴드 (Needle Shield)]:</strong> 머리 위 꽃봉오리가
+                        활짝 피어나며 수천 개의 황금 가시를 세우면
+                        그 어떤 스트레스와 나쁜 기운도 절대 가까이 다가오지 못하게 막아냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 31 -->
+            <article class="card">
+                <img src="31_Glitch_글리치.png" alt="글리치" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.31 · 네온 시티의 버그 고양이 해커</span>
+                    <h2 class="card-title">글리치 (Glitch)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 예측 불허의 4차원 장난꾸러기로 보안 시스템을 뚫고
+                            이모티콘을 띄우는 게 취미</li>
+                        <li><strong>좋아하는 것:</strong> 번쩍이는 네온사인, 캔 참치 데이터, 레트로
+                            게임기, 빗방울 튀는 아스팔트</li>
+                        <li><strong>싫어하는 것:</strong> 백신 프로그램, 전원 끄기, 지루한 규칙</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [시스템 오버라이드 (System Override)]:</strong> 꼬리를
+                        흔들어 에러 코드를 뿌리면
+                        답답하고 꽉 막힌 현실의 벽을 해킹해 짜릿한 자유의 통로를 열어줍니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 32 -->
+            <article class="card">
+                <img src="32_Volt_볼트.png" alt="볼트" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.32 · 200% 과충전 메카닉 토끼</span>
+                    <h2 class="card-title">볼트 (Volt)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 1초도 가만히 있지 못하는 텐션 폭발 에너자이저,
+                            덤벙대지만 추진력은 최고</li>
+                        <li><strong>좋아하는 것:</strong> 급속 충전기, 스파크 튀는 소리, 에너지 드링크,
+                            밤샘 질주</li>
+                        <li><strong>싫어하는 것:</strong> 배터리 1% 경고음, 방전, 느릿느릿한 로딩
+                            화면</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [기가 부스트 (Giga Boost)]:</strong> 번개 귀에서 찌릿한
+                        스파크가 튀면
+                        방전되어 축 처진 사람에게 순식간에 200% 풀충전 활력을 꽂아 넣습니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 33 -->
+            <article class="card">
+                <img src="33_Chrome_크롬.png" alt="크롬" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.33 · 기억을 기록하는 AI 올빼미</span>
+                    <h2 class="card-title">크롬 (Chrome)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 늘 무표정하고 냉철해 보이지만 사실은 소중한 추억들을
+                            몰래 백업해 두는 로맨티스트</li>
+                        <li><strong>좋아하는 것:</strong> 빗소리, 0과 1의 배열, 옥상 야경, 오래된
+                            사진 파일</li>
+                        <li><strong>싫어하는 것:</strong> 데이터 손실, 거짓말, 시끄러운 소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [메모리 아카이브 (Memory Archive)]:</strong> 렌즈
+                        눈동자가 찰칵 빛나면
+                        잊고 싶지 않은 가장 찬란했던 순간을 영원히 지워지지 않는 보석으로 저장합니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 34 -->
+            <article class="card">
+                <img src="34_Kkaebi_깨비.png" alt="깨비" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.34 · 흥이 넘치는 장난꾸러기 도깨비</span>
+                    <h2 class="card-title">깨비 (Kkaebi)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 호탕하게 웃으며 내기를 걸기 좋아하지만 약속은 칼같이
+                            지키는 의리파 장난꾸러기</li>
+                        <li><strong>좋아하는 것:</strong> 메밀묵, 방망이 두드리기, 풍물놀이 장단, 씨름
+                            한판</li>
+                        <li><strong>싫어하는 것:</strong> 말 피(수수팥떡 붉은색), 심술궂은 놀부 심보,
+                            심심한 날</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [도깨비 방망이 뚝딱!]:</strong> 작은 방망이를 허공에 뚝딱 휘두르면
+                        걱정 근심은 온데간데없이 사라지고 뜻밖의 행운과 웃음이 쏟아져 내립니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 35 -->
+            <article class="card">
+                <img src="35_Hoya_호야.png" alt="호야" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.35 · 푸른 여우 구슬을 품은 아기 구미호</span>
+                    <h2 class="card-title">호야 (Hoya)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 도도한 척 새침하게 굴지만 칭찬 한마디에 꼬리 아홉 개가
+                            프로펠러처럼 돌아가는 순수파</li>
+                        <li><strong>좋아하는 것:</strong> 보름달 아래 산책, 비단 부채, 달콤한 약과,
+                            반짝이는 유리구슬</li>
+                        <li><strong>싫어하는 것:</strong> 사냥개 짖는 소리, 털 엉키는 비 오는 날, 구슬
+                            빼앗으려는 욕심쟁이</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [여우 구슬의 속삭임]:</strong> 푸른 여우불이 둥실둥실 춤을 추면
+                        마음속에 숨겨둔 진짜 소원을 비춰주고 용기 있게 나아갈 지혜를 빌려줍니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 36 -->
+            <article class="card">
+                <img src="36_Haechi_해치.png" alt="해치" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.36 · 나쁜 기운을 막아주는 수호 해태</span>
+                    <h2 class="card-title">해치 (Haechi)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 듬직하고 정의감 넘치는 골목대장 스타일, 약한 친구를
+                            괴롭히는 나쁜 기운은 절대 못 참음</li>
+                        <li><strong>좋아하는 것:</strong> 따뜻한 햇볕 쬐기, 정의로운 이야기, 곶감,
+                            웅장한 북소리</li>
+                        <li><strong>싫어하는 것:</strong> 불공평한 반칙, 거짓말, 불장난과 나쁜
+                            액운</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [액운 타파 박치기]:</strong> 단단한 수호의 뿔이 황금빛으로 빛나면
+                        다가오는 모든 불운과 나쁜 기운을 뻥 차버리고 평안한 하루를 지켜줍니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 37 -->
+            <article class="card">
+                <img src="37_Macaron_마카롱.png" alt="마카롱" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.37 · 겉바속쫀 달콤한 마카롱 요정</span>
+                    <h2 class="card-title">마카롱 (Macaron)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 기분이 좋으면 달콤한 바닐라 향기를 풍기는 사랑스러운
+                            분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 애프터눈 티타임, 예쁜 리본 포장, 슈가 파우더
+                            눈꽃, 기분 좋은 수다</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅한 습기, 찌그러지기, 쓴 아메리카노(하지만
+                            같이 먹으면 좋아함!)</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [슈가 러시 (Sugar Rush)]:</strong> 달콤한 크림 가루를
+                        사르르 흩뿌리면
+                        당 떨어져 예민해진 마음을 순식간에 사르르 녹여 행복 지수를 채워줍니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 38 -->
+            <article class="card">
+                <img src="38_Mocha_모카.png" alt="모카" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.38 · 포근한 티라미수 곰돌이 바리스타</span>
+                    <h2 class="card-title">모카 (Mocha)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 누구의 고민이든 묵묵히 들어주며 따뜻한 위로 한 잔을
+                            건네는 다정다감한 힐러</li>
+                        <li><strong>좋아하는 것:</strong> 비 오는 날의 재즈 음악, 폭신한 쿠션, 코코아
+                            파우더 톡톡 뿌리기, 낮잠</li>
+                        <li><strong>싫어하는 것:</strong> 재촉하기, 차갑게 식어버린 커피, 코코아 가루
+                            재채기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [웜 라떼 허그 (Warm Latte Hug)]:</strong> 폭신한 곰돌이
+                        품으로 꼭 안아주면
+                        차가운 바람에 얼어붙었던 마음까지 갓 내린 라떼처럼 따뜻하게 데워줍니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 39 -->
+            <article class="card">
+                <img src="39_Pudding_푸딩.png" alt="푸딩" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.39 · 탱글탱글 커스터드 푸딩 강아지</span>
+                    <h2 class="card-title">푸딩 (Pudding)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 꼬리만 흔들어도 온몸이 탱글탱글 춤을 추는 해맑고 애교
+                            넘치는 순둥이</li>
+                        <li><strong>좋아하는 것:</strong> 은색 디저트 스푼, 체리 꼭지, 산책 나가기,
+                            폭신한 접시 침대</li>
+                        <li><strong>싫어하는 것:</strong> 뾰족한 포크, 혼자 남겨지기, 꽝꽝
+                            얼어버리기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [탱글 바운스 (Bouncy Bounce)]:</strong> 온몸을 탱글탱글
+                        흔들며 점프하면
+                        무겁고 우울한 기분마저 통통 튀어 오르는 웃음으로 튕겨내 버립니다.
+                    </div>
+                </div>
+            </article>
+            <!-- 40 -->
+            <article class="card">
+                <img src="40_MelonSoda_멜론소다.png" alt="멜론소다" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.40 · 톡 쏘는 크림소다 개구리</span>
+                    <h2 class="card-title">멜론소다 (Melon Soda)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 뽀글뽀글 탄산처럼 톡 쏘는 유머 감각으로 주변을 시원하게
+                            만드는 재치만점 수다쟁이</li>
+                        <li><strong>좋아하는 것:</strong> 얼음 부딪히는 딸랑 소리, 줄무늬 빨대, 레트로
+                            카페 창가 자리, 비 온 뒤 맑음</li>
+                        <li><strong>싫어하는 것:</strong> 김빠진 탄산, 미지근한 온도, 빨대
+                            막히기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스파클링 팝! (Sparkling Pop!)]:</strong> 탄산 기포가
+                        팡팡 터지며 시원한 바람을 일으키면
+                        머릿속을 꽉 채운 답답한 고민들을 한 번에 뻥 뚫어줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 41 -->
+            <article class="card">
+                <img src="41_BlueHawaii_블루하와이.png" alt="블루하와이" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.41 · 시원한 휴양지 칵테일 바다표범</span>
+                    <h2 class="card-title">블루 하와이 (Blue Hawaii)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 바닷바람처럼 느긋하고 낙천적이며, 함께 있으면 금세
+                            휴양지에 온 듯 여유로워지는 분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 파인애플 조각, 미니 칵테일 우산, 햇살 반짝이는
+                            에메랄드 파도, 선베드 낮잠</li>
+                        <li><strong>싫어하는 것:</strong> 찌는 듯한 무더위, 칵테일 잔이 비는 것, 바쁜
+                            일정</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [트로피컬 웨이브! (Tropical Wave!)]:</strong> 시원한
+                        바닷물결 파도가 밀려오며 지친 몸과 마음에 청량한 휴양지 바캉스 기분을 선사합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 42 -->
+            <article class="card">
+                <img src="42_BlackSesameLatte_흑임자라떼.png" alt="흑임자라떼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.42 · 고소한 수묵화 너구리</span>
+                    <h2 class="card-title">흑임자 라떼 (Black Sesame Latte)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 묵직하고 차분한 내공을 지녔으며, 한마디를 건네도 깊은
+                            여운과 고소함을 남기는 어른스러운 책벌레</li>
+                        <li><strong>좋아하는 것:</strong> 볶은 검은깨 향, 따뜻한 찻잔, 한옥 처마 밑
+                            빗소리, 쫀득한 인절미</li>
+                        <li><strong>싫어하는 것:</strong> 요란한 소음, 조급함, 너무 달기만 한
+                            간식</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [고소함 듬뿍! (Nutty Cream!)]:</strong> 진하고 고소한
+                        흑임자 크림이 포근하게 감싸 안으며 불안한 마음을 차분하고 단단하게 가라앉혀 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 43 -->
+            <article class="card">
+                <img src="43_MeteorShower_밤하늘유성우.png" alt="밤하늘유성우"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.43 · 밤하늘을 헤엄치는 우주 고래</span>
+                    <h2 class="card-title">밤하늘 유성우 (Meteor Shower)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 몽상가 기질이 다분하고 다정하며, 남들의 작은 소원도 귀
+                            기울여 들어주는 조용한 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 별똥별 꼬리, 은하수 산책, 새벽 2시의 정적,
+                            반짝이는 성운</li>
+                        <li><strong>싫어하는 것:</strong> 빛 공해, 소원을 잊어버리는 것, 차가운 잿빛
+                            구름</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [위싱 스타! (Wishing Star!)]:</strong> 쏟아지는 별똥별
+                        빛이 밤하늘을 가르며 마음속 간절한 소원에 반짝이는 희망과 용기를 더해 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 44 -->
+            <article class="card">
+                <img src="44_StrawberryTanghulu_딸기탕후루.png" alt="딸기탕후루"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.44 · 반짝반짝 설탕 코팅 고슴도치</span>
+                    <h2 class="card-title">딸기 탕후루 (Strawberry Tanghulu)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 겉은 바삭하고 속은 상큼달콤한 반전 매력의 소유자로,
+                            어디서든 시선을 사로잡는 트렌드세터</li>
+                        <li><strong>좋아하는 것:</strong> 유리알처럼 투명한 설탕 코팅, 새콤달콤 생딸기,
+                            바삭한 첫입 소리, 반짝이는 조명</li>
+                        <li><strong>싫어하는 것:</strong> 습기 때문에 끈적해지는 것, 시큼하기만 한 딸기,
+                            단단한 꼬치</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [크리스탈 크런치! (Crystal Crunch!)]:</strong> 바삭하고
+                        경쾌한 설탕 코팅이 부서지며 상큼달콤한 에너지로 처진 기분을 단번에 깨워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 45 -->
+            <article class="card">
+                <img src="45_MatchaTiramisu_말차티라미수.png" alt="말차티라미수"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.45 · 진한 녹차 파우더 숲속 알파카</span>
+                    <h2 class="card-title">말차 티라미수 (Matcha Tiramisu)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 섬세하고 따뜻한 감성을 지녔으며, 쌉싸름한 진심 뒤에
+                            부드러운 다정함을 숨긴 온화한 치유자</li>
+                        <li><strong>좋아하는 것:</strong> 고운 말차 파우더, 촉촉한 에스프레소 시트,
+                            마스카포네 크림, 햇살 드는 정원</li>
+                        <li><strong>싫어하는 것:</strong> 텁텁한 맛, 서두르는 식사, 뭉친 파우더</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [멜팅 말차! (Melting Matcha!)]:</strong> 진한 말차와
+                        부드러운 크림이 사르르 녹아내리며 지친 일상에 깊고 포근한 휴식을 내려줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 46 -->
+            <article class="card">
+                <img src="46_ThunderSpark_번개스파크.png" alt="번개스파크"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.46 · 고압 전류를 뿜어내는 배터리 치타</span>
+                    <h2 class="card-title">번개 스파크 (Thunder Spark)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 직관적이고 행동력이 넘치며, 순식간에 분위기를 끌어올리는
+                            열정 가득한 스피드스터</li>
+                        <li><strong>좋아하는 것:</strong> 100% 충전 상태, 번쩍이는 스파크, 전력
+                            질주, 짜릿한 긴장감</li>
+                        <li><strong>싫어하는 것:</strong> 배터리 방전, 느릿느릿한 템포, 정체된
+                            공기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [하이볼트 대시! (High-Volt Dash!)]:</strong> 눈부신
+                        번개 섬광과 함께 초고속으로 질주하며 나른함과 무기력함을 한순간에 날려 버립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 47 -->
+            <article class="card">
+                <img src="47_SakuraMochi_벚꽃모찌.png" alt="벚꽃모찌" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.47 · 벚꽃잎을 두른 봄날의 찹쌀떡 토끼</span>
+                    <h2 class="card-title">벚꽃 모찌 (Sakura Mochi)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 수줍음이 많지만 속이 깊고 다정하며, 봄바람처럼 살랑살랑
+                            주변을 설레게 만드는 로맨티스트</li>
+                        <li><strong>좋아하는 것:</strong> 흩날리는 벚꽃잎, 말랑말랑 찹쌀떡, 짭짤달콤한
+                            벚꽃잎 향, 따뜻한 봄볕</li>
+                        <li><strong>싫어하는 것:</strong> 꽃샘추위, 갑작스러운 돌풍, 딱딱하게 굳은
+                            떡</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스프링 블라썸! (Spring Blossom!)]:</strong> 향긋한
+                        벚꽃잎과 말랑한 찹쌀떡 기운이 퍼져나가며 차가웠던 마음에 따뜻한 봄날의 설렘을 피워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 48 -->
+            <article class="card">
+                <img src="48_DeepSeaAngler_심해아귀.png" alt="심해아귀"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.48 · 영롱한 초롱불을 밝히는 심해 아귀</span>
+                    <h2 class="card-title">심해 아귀 (Deep Sea Angler)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 엉뚱하고 유쾌한 반전 매력을 지녔으며, 어두운 상황에서도
+                            자신만의 빛으로 길을 밝혀 주는 길잡이</li>
+                        <li><strong>좋아하는 것:</strong> 반짝이는 초롱불, 깊은 바닷속 탐험, 신비로운
+                            발광 생물, 조용한 심해</li>
+                        <li><strong>싫어하는 것:</strong> 눈부신 직사광선, 시끄러운 수면 위, 길을 잃는
+                            것</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [비콘 글로우! (Beacon Glow!)]:</strong> 어둠 속에서
+                        영롱하게 빛나는 초롱불이 환하게 켜지며 앞이 보이지 않던 막막한 길에 환한 빛을 비춰 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 49 -->
+            <article class="card">
+                <img src="49_CinnamonRoll_시나몬롤.png" alt="시나몬롤" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.49 · 슈가 아이싱이 녹아내리는 베이커리 달팽이</span>
+                    <h2 class="card-title">시나몬 롤 (Cinnamon Roll)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 느긋하고 포근하며, 서두르지 않아도 결국 가장 달콤한
+                            결과를 만들어 내는 따뜻한 홈베이커</li>
+                        <li><strong>좋아하는 것:</strong> 갓 구운 빵 냄새, 달콤한 슈가 아이싱, 은은한
+                            시나몬 향, 나른한 아침 햇살</li>
+                        <li><strong>싫어하는 것:</strong> 타버린 빵 가장자리, 재촉하는 목소리, 차갑게
+                            식은 디저트</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스위트 스월! (Sweet Swirl!)]:</strong> 돌돌 말린 시나몬
+                        향과 따뜻한 슈가 아이싱이 퍼지며 서두르느라 지친 마음을 포근하게 달래 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 50 -->
+            <article class="card">
+                <img src="50_PinaColada_피냐콜라다.png" alt="피냐콜라다" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.50 · 코코넛 밀크를 뒤집어쓴 하얀 양</span>
+                    <h2 class="card-title">피냐 콜라다 (Piña Colada)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 포근하고 다정하며, 주변 사람들에게 부드러운 위로와 기분
+                            좋은 휴식을 건네는 평화주의자</li>
+                        <li><strong>좋아하는 것:</strong> 고소한 코코넛 크림, 상큼한 파인애플 주스,
+                            푹신한 구름 같은 양털, 해변가 산책</li>
+                        <li><strong>싫어하는 것:</strong> 떫은 맛, 거친 바람, 마음의 여유를 잃는
+                            것</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코코넛 브리즈! (Coconut Breeze!)]:</strong> 부드러운
+                        코코넛 크림과 상큼한 파인애플 바람이 불어오며 긴장된 어깨를 스르르 풀어 주고 평온함을 안겨 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 51 -->
+            <article class="card">
+                <img src="51_MintChocoChip_민트초코칩.png" alt="민트 초코칩"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.51 · 상쾌한 박하 잎과 달콤한 초코칩이 콕콕 박힌 쿨톤 매력의
+                        토끼</span>
+                    <h2 class="card-title">민트 초코칩 (Mint Choco Chip)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 얼음 조각이 떠다니는 민트 아이스크림처럼 서늘하고 톡톡
+                            튀며, 장난기 가득한 농담으로 주변을 시원하게 웃음 짓게 만드는 분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 청량한 민트 향, 콕콕 박힌 다크 초코칩, 얼음이
+                            부딪히는 소리, 시원한 아이스크림 스쿱</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅하고 무더운 공기, 녹아내린 아이스크림,
+                            지루하고 따분한 하루</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [민트 초코 프리즈! (Mint Choco Freeze!)]:</strong>
+                        상쾌한 박하 향과 달콤한 초코칩이 팡팡 튀며 무더위와 답답함을 단번에 얼려 버리는 청량 한 방을
+                        날립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 52 -->
+            <article class="card">
+                <img src="52_MilkyWay_밤하늘은하수.png" alt="밤하늘 은하수"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.52 · 쏟아지는 별빛과 보랏빛 성운을 머금은 몽환적인 우주
+                        토끼</span>
+                    <h2 class="card-title">밤하늘 은하수 (Milky Way)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 은하수 강물 끝자락에서 별가루를 뭉쳐 빚어진 신비로운
+                            밤의 수호자로, 고요하고 차분하게 누군가의 소원을 들어주는 다정한 몽상가</li>
+                        <li><strong>좋아하는 것:</strong> 쏟아지는 별빛, 보랏빛 성운, 황금빛 별가루,
+                            고요한 미드나잇 블루 밤하늘</li>
+                        <li><strong>싫어하는 것:</strong> 별을 가리는 짙은 구름, 소란스러운 소음, 반짝임
+                            없는 삭막한 밤</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [밀키웨이 드림! (Milky Way Dream!)]:</strong> 쏟아지는
+                        별빛과 보랏빛 성운이 감싸 안으며 어지러운 마음을 고요하고 몽환적인 밤하늘로 데려가 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 53 -->
+            <article class="card">
+                <img src="53_HoneySunflower_꿀벌과해바라기.png" alt="꿀벌과 해바라기"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.53 · 한여름의 뜨거운 태양과 달콤한 아카시아 꿀을 품은
+                        에너자이저 토끼</span>
+                    <h2 class="card-title">꿀벌과 해바라기 (Honey Sunflower)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 황금빛 해바라기 꽃밭에서 꿀을 모으다 낮잠에 빠질 만큼
+                            부지런하면서도, 보기만 해도 기분 좋은 활력을 불어넣는 에너자이저</li>
+                        <li><strong>좋아하는 것:</strong> 한여름의 뜨거운 태양, 달콤한 아카시아 꿀, 노란
+                            해바라기 꽃잎, 꿀벌들의 웅웅거리는 소리</li>
+                        <li><strong>싫어하는 것:</strong> 흐린 날씨, 시들어 버린 꽃, 게으르고 나른한
+                            오후</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [허니 선샤인! (Honey Sunshine!)]:</strong> 따스한
+                        햇살과 달콤한 꿀 향기가 가득 쏟아지며 무기력한 마음에 활활 타오르는 여름 에너지를 채워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 54 -->
+            <article class="card">
+                <img src="54_EarlGreyMilkTea_얼그레이밀크티.png" alt="얼그레이 밀크티"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.54 · 베르가못 향기가 은은하게 감도는 차분하고 클래식한 홍차
+                        토끼</span>
+                    <h2 class="card-title">얼그레이 밀크티 (Earl Grey Milk Tea)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 오후의 티타임처럼 여유롭고 우아하며, 은은한 베르가못
+                            향기처럼 곁에 있을수록 포근하고 클래식한 무드를 전하는 신사 숙녀</li>
+                        <li><strong>좋아하는 것:</strong> 찻잔 속에서 피어오르는 홍차 김, 베르가못 향기,
+                            부드러운 밀크티, 조용한 애프터눈 티타임</li>
+                        <li><strong>싫어하는 것:</strong> 떫게 우려진 홍차, 서두르는 분위기, 소란스러운
+                            소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [얼그레이 브레이크! (Earl Grey Break!)]:</strong>
+                        은은한 베르가못 향기와 부드러운 밀크티 김가 포근하게 피어오르며 바쁘고 지친 마음에 여유로운 티타임을
+                        선물합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 55 -->
+            <article class="card">
+                <img src="55_LavenderDream_라벤더드림.png" alt="라벤더 드림"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.55 · 보랏빛 허브 향기로 달콤한 단잠을 선물하는 힐링
+                        토끼</span>
+                    <h2 class="card-title">라벤더 드림 (Lavender Dream)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 바람이 불 때마다 보랏빛 물결이 일렁이는 프로방스 언덕의
+                            정령처럼, 마음을 편안하게 가라앉혀 주는 다정한 힐러</li>
+                        <li><strong>좋아하는 것:</strong> 보랏빛 라벤더 물결, 향긋한 허브 바람, 포근한
+                            연보라 노을, 달콤한 단잠</li>
+                        <li><strong>싫어하는 것:</strong> 뒤척이는 불면의 밤, 메마른 바람, 날카로운
+                            소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [라벤더 슬립! (Lavender Sleep!)]:</strong> 향긋한 허브
+                        바람과 보랏빛 라벤더 향기가 포근하게 감싸며 긴장으로 굳은 마음을 스르르 녹여 달콤한 단잠으로
+                        이끕니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 56 -->
+            <article class="card">
+                <img src="56_SeaGlass_바다유리조각.png" alt="바다 유리 조각"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.56 · 파도에 깎이고 닦여 보석처럼 반짝이는 해변의 요정
+                        토끼</span>
+                    <h2 class="card-title">바다 유리 조각 (Sea Glass)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 파도에 깎이고 닦여 보석처럼 반짝이는 바다 유리처럼,
+                            맑고 청량하며 시간이 지날수록 더 빛나는 해변의 요정</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 에메랄드빛 바닷가, 파도 소리, 반투명한
+                            바다 유리 조각, 모래사장에 비치는 햇살</li>
+                        <li><strong>싫어하는 것:</strong> 탁하고 흐린 바닷물, 거친 파도, 버려진
+                            쓰레기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [씨글래스 웨이브! (Sea Glass Wave!)]:</strong> 맑은
+                        파도 소리와 반짝이는 바다 유리 빛이 밀려오며 답답하고 탁한 마음을 청량하게 씻어 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 57 -->
+            <article class="card">
+                <img src="57_AutumnMaple_단풍메이플시럽.png" alt="단풍 메이플 시럽"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.57 · 바삭하게 마른 낙엽 소리와 달콤한 메이플 향을 품은 가을
+                        토끼</span>
+                    <h2 class="card-title">단풍 메이플 시럽 (Autumn Maple)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 붉게 물든 단풍나무 숲속에서 다람쥐들과 도토리를 모으는
+                            계절 토끼로, 포근하고 정감 넘치는 가을 감성을 전하는 수집가</li>
+                        <li><strong>좋아하는 것:</strong> 바삭하게 마른 낙엽 밟는 소리, 달콤한 메이플
+                            시럽, 붉은 단풍잎, 도토리와 다람쥐 친구들</li>
+                        <li><strong>싫어하는 것:</strong> 쓸쓸한 늦가을 빈 가지, 축축한 비, 꿀벌 없는
+                            메마른 숲</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [메이플 선셋! (Maple Sunset!)]:</strong> 바삭한 낙엽
+                        소리와 달콤한 메이플 향기가 물씬 퍼지며 쓸쓸해진 마음에 포근한 가을 온기를 채워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 58 -->
+            <article class="card">
+                <img src="58_BlueberryYogurt_블루베리요거트.png" alt="블루베리 요거트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.58 · 꾸덕한 그릭 요거트 위에 달콤한 블루베리 콩포트를 얹은
+                        상큼 토끼</span>
+                    <h2 class="card-title">블루베리 요거트 (Blueberry Yogurt)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 아침 햇살이 비치는 브런치 테이블 위에서 탄생한 새콤달콤
+                            디저트 토끼로, 깔끔하면서도 상큼한 매력으로 기분 좋은 아침을 선물하는 상큼러</li>
+                        <li><strong>좋아하는 것:</strong> 꾸덕한 그릭 요거트, 달콤한 블루베리 콩포트,
+                            아침 햇살, 상큼한 브런치 테이블</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅하고 무거운 아침, 밍밍한 맛, 상한
+                            과일</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [베리 요거트 믹스! (Berry Yogurt Mix!)]:</strong>
+                        상큼한 블루베리 콩포트와 부드러운 요거트가 어우러져 무겁게 가라앉은 아침을 깔끔하고 산뜻하게 깨워
+                        줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 59 -->
+            <article class="card">
+                <img src="59_PistachioMacaron_피스타치오마카롱.png" alt="피스타치오 마카롱"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.59 · 고소한 견과류 크림과 바삭한 꼬끄의 식감을 닮은 세련된
+                        파리지앵 토끼</span>
+                    <h2 class="card-title">피스타치오 마카롱 (Pistachio Macaron)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 파리의 작은 디저트 부티크 쇼케이스 속에서 탄생한
+                            고풍스러운 토끼로, 고소한 피스타치오와 로즈 크림 핑크 포인트처럼 고급스럽고 세련된
+                            파리지앵</li>
+                        <li><strong>좋아하는 것:</strong> 고소한 견과류 크림, 바삭한 마카롱 꼬끄, 우아한
+                            파스텔 톤, 파리의 작은 디저트 부티크</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅해진 마카롱, 투박한 디저트, 세련되지 못한
+                            분위기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [파리지앵 파스텔! (Parisian Pastel!)]:</strong> 고소한
+                        피스타치오 향과 로즈 크림 핑크빛이 우아하게 어우러져 산만하고 거친 마음을 세련되고 고급스럽게 정돈해
+                        줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 60 -->
+            <article class="card">
+                <img src="60_SnowflakeRabbit_백설기눈토끼.png" alt="백설기 눈토끼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.60 · 첫눈이 내리는 고요한 겨울밤, 소복이 쌓인 눈으로 빚어낸
+                        순백의 토끼</span>
+                    <h2 class="card-title">백설기 눈토끼 (Snowflake Rabbit)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 겨울 숲의 달빛을 받으며 깨어난 맑고 투명한 눈의
+                            정령으로, 고요한 겨울밤처럼 순수하고 동화 같은 감성을 품은 순백의 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 첫눈이 내리는 고요한 겨울밤, 소복이 쌓인 눈,
+                            달빛 아래 설원, 겨울 열매의 붉은 포인트</li>
+                        <li><strong>싫어하는 것:</strong> 녹아내리는 눈, 짙은 안개, 어지럽고 소란스러운
+                            밤</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스노우플레이크 블레싱! (Snowflake
+                            Blessing!)]:</strong> 소복이 쌓인 눈과 달빛이 고요하게 내려앉으며 어지럽고
+                        지친 마음을 순백의 겨울밤처럼 맑고 평온하게 감싸 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 61 -->
+            <article class="card">
+                <img src="61_PeachOolongTea_피치우롱티.png" alt="피치우롱티"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.61 · 백도의 과즙과 우롱차 향기를 머금은 과즙미
+                        토끼</span>
+                    <h2 class="card-title">피치 우롱티 (Peach Oolong Tea)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 싱그럽고 다정하며, 은은하게 우러나는 차 향기처럼 곁에
+                            있을수록 기분 좋은 설렘을 주는 수다쟁이</li>
+                        <li><strong>좋아하는 것:</strong> 잘 익은 백도 복숭아, 유리잔 속 얼음 부딪히는
+                            소리, 구수한 우롱차, 햇살 드는 창가 자리</li>
+                        <li><strong>싫어하는 것:</strong> 떫게 우려진 찻물, 눅눅한 공기, 딱딱하고 덜
+                            익은 과일</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [피치 블로썸 티! (Peach Blossom Tea!)]:</strong>
+                        달콤한 복숭아 과즙과 향긋한 우롱차 안개가 피어오르며 텁텁하고 답답한 마음을 상쾌하게 씻어 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 62 -->
+            <article class="card">
+                <img src="62_EmeraldForest_에메랄드포레스트.png" alt="에메랄드포레스트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.62 · 고요한 숲속의 신비로운 보석을 품은 정령 토끼</span>
+                    <h2 class="card-title">에메랄드 포레스트 (Emerald Forest)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 차분하고 사려 깊으며, 오래된 숲처럼 흔들리지 않는
+                            고요함으로 지친 이들에게 쉼터를 내어주는 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 이끼 낀 바위, 나뭇잎 사이로 비치는 햇살,
+                            영롱한 에메랄드 원석, 새벽의 풀내음</li>
+                        <li><strong>싫어하는 것:</strong> 소란스러운 발자국 소리, 메마른 모래바람, 성급한
+                            재촉</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [포레스트 생추어리! (Forest Sanctuary!)]:</strong>
+                        에메랄드 빛줄기와 싱그러운 숲의 바람이 불어오며 어지러운 생각들을 고요하고 맑게 가라앉혀 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 63 -->
+            <article class="card">
+                <img src="63_SaltedCaramel_솔티드캐러멜.png" alt="솔티드캐러멜"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.63 · 황금빛 캐러멜에 암염 결정을 뿌린 달콤짭짤
+                        토끼</span>
+                    <h2 class="card-title">솔티드 캐러멜 (Salted Caramel)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 유쾌하고 장난기 넘치는 재치꾼으로, 짭짤한 농담 뒤에
+                            진한 달콤함을 숨긴 중독성 강한 분위기 메이커</li>
+                        <li><strong>좋아하는 것:</strong> 보글보글 끓는 황금빛 시럽, 반짝이는 하얀 암염
+                            결정, 바삭한 크로플, 달콤한 디저트 타임</li>
+                        <li><strong>싫어하는 것:</strong> 시커멓게 타버린 설탕, 밍밍하고 심심한 맛,
+                            지루한 침묵</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [솔티 스파크! (Salty Spark!)]:</strong> 진득한 황금빛
+                        캐러멜과 톡 쏘는 소금 결정이 어우러져 나른하고 무기력한 기분을 단번에 깨워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 64 -->
+            <article class="card">
+                <img src="64_CherryBlossomAide_체리블로썸에이드.png" alt="체리블로썸에이드"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.64 · 탄산수 속에 절인 벚꽃잎이 떠다니는 봄날의 탄산
+                        토끼</span>
+                    <h2 class="card-title">체리 블로썸 에이드 (Cherry Blossom Aide)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 톡 쏘는 탄산처럼 발랄하고 설렘이 가득하며, 봄바람처럼
+                            살랑살랑 주변에 화사한 웃음을 퍼뜨리는 로맨티스트</li>
+                        <li><strong>좋아하는 것:</strong> 흩날리는 분홍 벚꽃잎, 톡톡 터지는 탄산 기포,
+                            투명한 유리병, 봄축제 거리 산책</li>
+                        <li><strong>싫어하는 것:</strong> 김빠진 음료, 차가운 꽃샘추위, 시들어 버린
+                            꽃잎</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [사쿠라 스파클링! (Sakura Sparkling!)]:</strong>
+                        분홍빛 벚꽃잎과 상쾌한 탄산 기포가 팡팡 터지며 무거웠던 마음에 봄날의 두근거림을 피워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 65 -->
+            <article class="card">
+                <img src="65_AuroraBorealis_오로라보레알리스.png" alt="오로라보레알리스"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.65 · 극지방의 밤하늘 위 빛의 커튼을 두른 극야
+                        토끼</span>
+                    <h2 class="card-title">오로라 보레알리스 (Aurora Borealis)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 몽환적이고 자유로운 영혼의 소유자로, 예측할 수 없는
+                            신비로운 매력으로 밤하늘을 수놓는 몽상가</li>
+                        <li><strong>좋아하는 것:</strong> 일렁이는 에메랄드 빛줄기, 별이 쏟아지는 북극의
+                            밤, 반짝이는 빙하 조각, 고요한 설원</li>
+                        <li><strong>싫어하는 것:</strong> 눈부신 한낮의 햇빛, 짙게 낀 먹구름, 틀에 박힌
+                            규칙</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [노던 커튼! (Northern Curtain!)]:</strong> 영롱한
+                        초록빛과 보랏빛 오로라 파동이 하늘을 가로지르며 막막하고 어두운 마음에 환상적인 영감을 비춰 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 66 -->
+            <article class="card">
+                <img src="66_MangoCoconutSago_망고코코넛사고.png" alt="망고코코넛사고"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.66 · 애플망고 퓨레와 코코넛 밀크가 어우러진 열대 디저트
+                        토끼</span>
+                    <h2 class="card-title">망고 코코넛 사고 (Mango Coconut Sago)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 한여름 태양처럼 밝고 에너지가 넘치며, 함께 있는
+                            것만으로도 휴양지에 온 듯한 활력을 불어넣는 긍정왕</li>
+                        <li><strong>좋아하는 것:</strong> 잘 익은 애플망고, 탱글탱글한 사고 펄, 고소한
+                            코코넛 밀크, 야자수 그늘 아래 휴식</li>
+                        <li><strong>싫어하는 것:</strong> 차가운 겨울바람, 밍밍하게 녹은 얼음, 우울한
+                            표정</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [트로피컬 스플래시! (Tropical Splash!)]:</strong>
+                        달콤한 애플망고 과즙과 부드러운 코코넛 크림 물결이 밀려오며 지친 일상에 눈부신 여름 에너지를 채워
+                        줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 67 -->
+            <article class="card">
+                <img src="67_AntiquePorcelain_앤틱포슬린.png" alt="앤틱포슬린"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.67 · 푸른 꽃무늬 백자 찻잔에서 깨어난 도자기 토끼</span>
+                    <h2 class="card-title">앤틱 포슬린 (Antique Porcelain)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 단정하고 기품 있으며 세심한 배려심을 지녔지만, 호기심이
+                            동하면 찻잔 밖 세상을 몰래 탐험하는 엉뚱한 숙녀</li>
+                        <li><strong>좋아하는 것:</strong> 섬세한 코발트 블루 꽃무늬, 은은한 달빛, 클래식
+                            오르골 소리, 반짝이는 유리 장식장</li>
+                        <li><strong>싫어하는 것:</strong> 거칠고 부주의한 행동, 먼지 쌓인 선반, 시끄러운
+                            소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [세라믹 하모니! (Ceramic Harmony!)]:</strong> 맑고
+                        청아한 도자기 종소리가 울려 퍼지며 어수선하고 산만해진 마음을 단정하고 평온하게 정돈해 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 68 -->
+            <article class="card">
+                <img src="68_RaspberryDarkChoco_라즈베리다크초코.png" alt="라즈베리다크초코"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.68 · 다크 가나슈 속에 라즈베리 필링을 숨긴 쇼콜라
+                        토끼</span>
+                    <h2 class="card-title">라즈베리 다크초코 (Raspberry Dark Choco)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 겉은 쌉싸름하고 도도해 보이지만 속에는 새콤달콤한
+                            다정함을 가득 품고 있는 매력적인 츤데레</li>
+                        <li><strong>좋아하는 것:</strong> 진한 다크 가나슈, 루비빛 산딸기 잼, 벨벳
+                            리본, 아늑한 쇼콜라티에 공방</li>
+                        <li><strong>싫어하는 것:</strong> 너무 가볍고 들뜬 분위기, 지나치게 달기만 한
+                            사탕, 차갑게 굳은 초콜릿</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [벨벳 프랄린! (Velvet Praline!)]:</strong> 깊고 진한
+                        다크초코 향기와 상큼한 라즈베리 과즙이 어우러져 지치고 허전한 마음을 달콤하게 채워 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 69 -->
+            <article class="card">
+                <img src="69_CloudLemonade_클라우드레모네이드.png" alt="클라우드레모네이드"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.69 · 뭉게구름과 블루 레모네이드가 만난 청량 토끼</span>
+                    <h2 class="card-title">클라우드 레모네이드 (Cloud Lemonade)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 구름 한 점 없는 여름 하늘처럼 시원시원하고 쾌활하며,
+                            고민이 있는 친구에게 상큼한 해답을 건네는 해결사</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 하늘의 뭉게구름, 톡 쏘는 블루 레모네이드,
+                            상큼한 레몬 슬라이스, 해변가 산들바람</li>
+                        <li><strong>싫어하는 것:</strong> 눅눅한 장마철, 김빠진 에이드, 답답하게 꽉 막힌
+                            실내</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스카이 피즈! (Sky Fizz!)]:</strong> 시원한 블루 레모네이드
+                        바람과 뭉게구름 거품이 피어오르며 머릿속을 무겁게 누르던 고민을 한 방에 날려 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 70 -->
+            <article class="card">
+                <img src="70_GoldenMoonlight_골든문라이트.png" alt="골든문라이트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.70 · 보름달의 황금빛 달무리와 계수나무 향기를 품은
+                        달토끼</span>
+                    <h2 class="card-title">골든 문라이트 (Golden Moonlight)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 온화하고 자애로우며, 고요한 달빛처럼 밤새 누군가의
+                            꿈자리를 포근하게 지켜 주는 다정한 수호신</li>
+                        <li><strong>좋아하는 것:</strong> 환하게 차오른 보름달, 은은한 계수나무 꽃향기,
+                            황금빛 달무리, 고요한 밤산책</li>
+                        <li><strong>싫어하는 것:</strong> 달을 가리는 짙은 구름, 소란스러운 다툼, 차가운
+                            어둠</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [루나 블레싱! (Luna Blessing!)]:</strong> 보름달의
+                        따스한 황금빛 달무리가 포근하게 내려앉아 지친 하루의 피로를 녹이고 평안한 꿈을 선물합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 71 -->
+            <article class="card">
+                <img src="71_SilverStarlight_실버스타라이트.png" alt="실버스타라이트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.71 · 맑은 겨울밤 은하수를 건너온 듯, 차갑고 영롱한 별빛과
+                        백은의 고요함을 품은 달토끼</span>
+                    <h2 class="card-title">실버 스타라이트 (Silver Starlight)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 차분하고 이지적이며, 은하수처럼 고요하게 누군가를 멀리서
+                            지켜보는 신비로운 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 쏟아지는 별빛, 맑은 겨울밤, 미스릴처럼 반짝이는
+                            은빛, 고요한 성운</li>
+                        <li><strong>싫어하는 것:</strong> 별빛을 가리는 먹구름, 소란스러운 소음, 탁한
+                            공기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타리 실드! (Starry Shield!)]:</strong> 은하수의
+                        차가운 은빛 별가루가 보호막을 형성해 어둠과 악몽을 정화하고 마음의 평화를 되찾아 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 72 -->
+            <article class="card">
+                <img src="72_LunarEclipse_루나이클립스.png" alt="루나이클립스"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.72 · 붉은 개기월식이 찾아온 신비로운 밤, 핏빛 달의 마력과
+                        고대의 예언을 간직한 달토끼</span>
+                    <h2 class="card-title">루나 이클립스 (Lunar Eclipse)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 카리스마 넘치고 고혹적이며, 붉은 달처럼 강렬하면서도
+                            신비로운 예언의 화신</li>
+                        <li><strong>좋아하는 것:</strong> 개기월식의 붉은 달, 고대의 예언, 깊은 밤의
+                            마력, 극적인 대비</li>
+                        <li><strong>싫어하는 것:</strong> 달빛을 가리는 인위적인 빛, 예언을 무시하는 자,
+                            평온한 일상</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [블러드 문 프로페시! (Blood Moon
+                            Prophecy!)]:</strong> 핏빛 달의 마력이 예언의 붉은 빛을 뿜어내 적의
+                        움직임을 읽고 강력한 저주를 내립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 73 -->
+            <article class="card">
+                <img src="73_BlueMoonMirage_블루문미라지.png" alt="블루문미라지"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.73 · 한 달에 두 번 뜨는 기적의 푸른 달밤, 몽환적인 안개와
+                        소원의 물결을 부르는 달토끼</span>
+                    <h2 class="card-title">블루문 미라지 (Blue Moon Mirage)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 몽환적이고 청량하며, 푸른 달처럼 소원을 이루어 주는
+                            부드러운 정령</li>
+                        <li><strong>좋아하는 것:</strong> 블루문, 몽환적인 안개, 소원의 물결, 맑은
+                            밤바다</li>
+                        <li><strong>싫어하는 것:</strong> 탁한 물, 이뤄지지 않는 소원, 거친
+                            파도</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [미라지 위시! (Mirage Wish!)]:</strong> 푸른 달빛의
+                        안개가 소원의 물결을 일으켜 마음을 치유하고 작은 기적을 선물합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 74 -->
+            <article class="card">
+                <img src="74_AuroraVeil_오로라베일.png" alt="오로라베일"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.74 · 극지방의 빙하 위에서 춤추는 오로라의 커튼을 엮어 망토로
+                        두른 신비의 달토끼</span>
+                    <h2 class="card-title">오로라 베일 (Aurora Veil)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 황홀하며, 오로라처럼 아름답게 춤추는 빛의
+                            전령</li>
+                        <li><strong>좋아하는 것:</strong> 춤추는 오로라, 극지의 빙하, 민트빛 극광,
+                            밤하늘의 장막</li>
+                        <li><strong>싫어하는 것:</strong> 빛을 가리는 폭설, 정지된 어둠, 차가운
+                            침묵</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오로라 베일! (Aurora Veil!)]:</strong> 오로라의 커튼이
+                        망토처럼 펼쳐져 빛의 보호막과 함께 신비로운 환상을 만들어 적을 현혹합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 75 -->
+            <article class="card">
+                <img src="75_TwilightAmethyst_트와일라잇아메시스트.png" alt="트와일라잇아메시스트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.75 · 해가 지고 달이 뜨는 황혼의 경계에서, 자수정의 마력과
+                        황혼의 고요를 지키는 달토끼</span>
+                    <h2 class="card-title">트와일라잇 아메시스트 (Twilight Amethyst)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 고귀하고 우아하며, 황혼처럼 낮과 밤의 경계를 지키는
+                            고요한 수호신</li>
+                        <li><strong>좋아하는 것:</strong> 황혼의 보라빛 노을, 자수정, 마법의 시간,
+                            고요한 경계</li>
+                        <li><strong>싫어하는 것:</strong> 경계를 침범하는 자, 급격한 변화, 시끄러운
+                            소음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [아메시스트 더스크! (Amethyst Dusk!)]:</strong>
+                        자수정처럼 빛나는 황혼의 보라빛이 경계를 강화해 침입자를 막고 마음의 평온을 유지합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 76 -->
+            <article class="card">
+                <img src="76_SelenePearl_셀레네펄.png" alt="셀레네펄"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.76 · 고대 신화 속 달의 여신 셀레네가 흘린 진주 눈물에서
+                        태어난 순수하고 고결한 달토끼</span>
+                    <h2 class="card-title">셀레네 펄 (Selene Pearl)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 순수하고 고결하며, 달의 여신처럼 자애롭고 사랑스러운
+                            성스러운 존재</li>
+                        <li><strong>좋아하는 것:</strong> 진주의 광택, 달의 여신, 고결한 미소, 성스러운
+                            달빛</li>
+                        <li><strong>싫어하는 것:</strong> 불순한 마음, 진주가 상하는 것, 어두운
+                            그림자</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [셀레네 블레스! (Selene Bless!)]:</strong> 여신의 진주
+                        눈물이 성스러운 빛을 발하며 순수함으로 어둠을 정화하고 축복을 내립니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 77 -->
+            <article class="card">
+                <img src="77_MidnightObsidian_미드나잇옵시디언.png" alt="미드나잇옵시디언"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.77 · 달조차 잠든 삭월(New Moon)의 밤, 흑요석의 방패로
+                        악몽을 막아주는 그림자 달토끼</span>
+                    <h2 class="card-title">미드나잇 옵시디언 (Midnight Obsidian)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 묵직하고 과묵하며, 흑요석처럼 단단하게 악몽으로부터
+                            지켜주는 그림자 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 삭월의 고요, 흑요석, 그림자 속 평온, 새벽의
+                            안개</li>
+                        <li><strong>싫어하는 것:</strong> 악몽, 빛의 침범, 소란스러운 밤</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [옵시디언 실드! (Obsidian Shield!)]:</strong> 흑요석의
+                        방패가 펼쳐져 악몽과 어둠의 침입을 완전히 차단하고 고요한 수호를 완성합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 78 -->
+            <article class="card">
+                <img src="78_StarlightMochiRabbit_별빛방아떡토끼.png" alt="별빛방아떡토끼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.78 · 달나라 계수나무 아래에서 은하수 별가루를 빻아 달콤한
+                        신화의 떡을 빚는 달토끼</span>
+                    <h2 class="card-title">별빛 방아 떡토끼 (Starlight Mochi
+                        Rabbit)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 포근하고 사랑스러우며, 떡을 빚듯 따뜻하게 마음을
+                            어루만져 주는 다정한 설화 속 존재</li>
+                        <li><strong>좋아하는 것:</strong> 계수나무, 별가루 떡, 달콤한 별사탕, 포근한
+                            달밤</li>
+                        <li><strong>싫어하는 것:</strong> 식어버린 떡, 외로운 밤, 계수나무가 시드는
+                            것</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타라이트 모찌! (Starlight Mochi!)]:</strong>
+                        별가루로 빚은 달콤한 떡이 포근한 온기를 전하며 지친 마음을 치유하고 행복을 선물합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 79 -->
+            <article class="card">
+                <img src="79_ArtemisHunter_아르테미스헌터.png" alt="아르테미스헌터"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.79 · 은빛 활과 달빛 화살을 메고 신화 속 밤의 숲을 누비는
+                        달의 사냥꾼 토끼</span>
+                    <h2 class="card-title">아르테미스 헌터 (Artemis Hunter)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 민첩하고 고결하며, 아르테미스처럼 밤의 숲을 수호하는
+                            당당한 사냥꾼</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 화살, 신성한 숲, 은빛 활, 고요한
+                            사냥</li>
+                        <li><strong>싫어하는 것:</strong> 숲을 해치는 자, 부정한 사냥, 달을 가리는
+                            어둠</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [문릿 애로우! (Moonlit Arrow!)]:</strong> 달빛으로 만든
+                        화살이 정확히 목표를 꿰뚫어 악을 정화하고 숲의 평화를 지킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- 80 -->
+            <article class="card">
+                <img src="80_CosmicChronos_코스믹크로노스.png" alt="코스믹크로노스"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.80 · 달의 차고 기욺으로 우주의 시간과 운명의 모래시계를 돌리는
+                        태초의 달토끼</span>
+                    <h2 class="card-title">코스믹 크로노스 (Cosmic Chronos)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 장엄하고 초월적이며, 영겁의 시간을 관조하는 태초의 우주
+                            신화 그 자체</li>
+                        <li><strong>좋아하는 것:</strong> 달의 주기, 운명의 모래시계, 태초의 별먼지,
+                            영원한 우주</li>
+                        <li><strong>싫어하는 것:</strong> 시간의 왜곡, 운명을 거스르는 자, 유한한
+                            소란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [크로노스 아워글라스! (Chronos Hourglass!)]:</strong>
+                        우주의 모래시계가 시간을 멈춰 적의 움직임을 봉인하고 운명의 흐름을 바로잡습니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.81 -->
+            <article class="card">
+                <img src="81_LunarCrystal_루나크리스탈.png" alt="루나크리스탈"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.81 · 달의 결정체를 수호하며 신비의 빛을 흩뿌리는
+                        달토끼</span>
+                    <h2 class="card-title">루나 크리스탈 (Lunar Crystal)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 맑고 투명하며, 결정처럼 순수하고 차분한 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 결정, 맑은 밤하늘, 고요한 별빛</li>
+                        <li><strong>싫어하는 것:</strong> 탁한 어둠, 결정이 깨지는 소리, 소란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [크리스탈 레이! (Crystal Ray!)]:</strong>
+                        달의 결정을 모아 순수한 빛의 광선을 발사해 적을 정화하고 보호막을 생성합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.82 -->
+            <article class="card">
+                <img src="82_StardustDancer_스타더스트댄서.png" alt="스타더스트댄서"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.82 · 별가루를 뿌리며 우주를 춤추는 달토끼</span>
+                    <h2 class="card-title">스타더스트 댄서 (Stardust Dancer)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 자유롭고 경쾌하며, 별빛처럼 반짝이는 낙천가</li>
+                        <li><strong>좋아하는 것:</strong> 별가루 춤, 은하수, 자유로운 움직임</li>
+                        <li><strong>싫어하는 것:</strong> 정체된 시간, 무거운 구속, 어둠의 침묵</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타더스트 왈츠! (Stardust Waltz!)]:</strong>
+                        별가루를 흩뿌리며 춤을 춰 적의 움직임을 어지럽히고 아군에게 별빛 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.83 -->
+            <article class="card">
+                <img src="83_ShadowMoonGuardian_섀도우문가디언.png" alt="섀도우문가디언"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.83 · 달그림자 속에서 악몽을 지키는 달토끼</span>
+                    <h2 class="card-title">섀도우 문 가디언 (Shadow Moon Guardian)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 과묵하고 든든하며, 그림자처럼 조용한 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 달그림자, 고요한 밤, 안전한 잠</li>
+                        <li><strong>싫어하는 것:</strong> 악몽, 그림자를 깨는 빛, 소란스러운
+                            침입</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [섀도우 베리어! (Shadow Barrier!)]:</strong>
+                        달그림자로 강력한 방벽을 만들어 아군을 보호하고 적의 공격을 흡수합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.84 -->
+            <article class="card">
+                <img src="84_AuroraDream_오로라드림.png" alt="오로라드림"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.84 · 오로라의 꿈을 엮는 달토끼</span>
+                    <h2 class="card-title">오로라 드림 (Aurora Dream)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 몽환적이고 신비로우며, 꿈처럼 부드러운 존재</li>
+                        <li><strong>좋아하는 것:</strong> 오로라 커튼, 꿈의 빛, 극광의 춤</li>
+                        <li><strong>싫어하는 것:</strong> 꿈을 깨는 소음, 차가운 현실, 빛의
+                            단절</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오로라 베일! (Aurora Veil!)]:</strong>
+                        오로라의 장막을 펼쳐 적을 환상 속에 가두고 아군에게 회복의 꿈을 선사합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.85 -->
+            <article class="card">
+                <img src="85_CosmicHeart_코스믹하트.png" alt="코스믹하트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.85 · 우주의 심장을 지키는 달토끼</span>
+                    <h2 class="card-title">코스믹 하트 (Cosmic Heart)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 따뜻하고 자애로우며, 우주의 중심을 지키는 존재</li>
+                        <li><strong>좋아하는 것:</strong> 우주의 맥박, 별의 온기, 연결된 영혼</li>
+                        <li><strong>싫어하는 것:</strong> 심장을 흔드는 혼란, 고립, 차가운 공허</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코스믹 펄스! (Cosmic Pulse!)]:</strong>
+                        우주의 심장에서 파동을 내보내 아군을 치유하고 적에게 강력한 충격을 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.86 -->
+            <article class="card">
+                <img src="86_MoonGardenKeeper_문가든키퍼.png" alt="문가든키퍼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.86 · 달나라 정원을 가꾸는 달토끼</span>
+                    <h2 class="card-title">문 가든 키퍼 (Moon Garden Keeper)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 온화하고 다정하며, 자연을 사랑하는 정원사</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 꽃, 싱싱한 풀, 조용한 정원</li>
+                        <li><strong>싫어하는 것:</strong> 시든 식물, 파괴된 정원, 거친 바람</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [문 블룸! (Moon Bloom!)]:</strong>
+                        달빛 정원의 꽃을 피워 아군에게 회복과 버프를 주고 적을 꽃향기로 혼란시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.87 -->
+            <article class="card">
+                <img src="87_EclipseSoul_이클립스소울.png" alt="이클립스소울"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.87 · 월식의 영혼을 품은 달토끼</span>
+                    <h2 class="card-title">이클립스 소울 (Eclipse Soul)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 강렬하고 신비로우며, 월식의 힘을 가진 영혼</li>
+                        <li><strong>좋아하는 것:</strong> 붉은 월식, 영혼의 빛, 강렬한 대비</li>
+                        <li><strong>싫어하는 것:</strong> 완전한 빛, 영혼의 희석, 약한 의지</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이클립스 버스트! (Eclipse Burst!)]:</strong>
+                        월식의 영혼을 폭발시켜 강력한 붉은 빛을 발사하고 적의 마력을 흡수합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.88 -->
+            <article class="card">
+                <img src="88_GalaxyWhisper_갤럭시위스퍼.png" alt="갤럭시위스퍼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.88 · 은하의 속삭임을 전하는 달토끼</span>
+                    <h2 class="card-title">갤럭시 위스퍼 (Galaxy Whisper)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 조용하고 지혜로우며, 은하의 비밀을 아는 전령</li>
+                        <li><strong>좋아하는 것:</strong> 은하의 속삭임, 별들의 이야기, 깊은
+                            우주</li>
+                        <li><strong>싫어하는 것:</strong> 소음으로 가려진 속삭임, 거짓된 이야기,
+                            고립</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [갤럭시 위스퍼! (Galaxy Whisper!)]:</strong>
+                        은하의 속삭임을 전달해 적의 정신을 혼란시키고 아군에게 지혜와 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.89 -->
+            <article class="card">
+                <img src="89_TempleOfMoon_템플오브문.png" alt="템플오브문"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.89 · 달의 신전을 지키는 사제 달토끼</span>
+                    <h2 class="card-title">템플 오브 문 (Temple of Moon)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 고귀하고 경건하며, 신전의 질서를 지키는 사제</li>
+                        <li><strong>좋아하는 것:</strong> 달의 신전, 경건한 기도, 성스러운 빛</li>
+                        <li><strong>싫어하는 것:</strong> 신전을 더럽히는 자, 불경, 혼돈</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [템플 블레싱! (Temple Blessing!)]:</strong>
+                        신전의 축복을 내려 아군 전체에게 강력한 보호와 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.90 -->
+            <article class="card">
+                <img src="90_EternalMoonBreeze_이터널문브리즈.png" alt="이터널문브리즈"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.90 · 영원한 달바람을 부르는 달토끼</span>
+                    <h2 class="card-title">이터널 문 브리즈 (Eternal Moon Breeze)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평온하고 영원하며, 달바람처럼 부드러운 존재</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 달바람, 부드러운 흐름, 끝없는
+                            하늘</li>
+                        <li><strong>싫어하는 것:</strong> 멈추는 바람, 거친 폭풍, 시간의 단절</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이터널 브리즈! (Eternal Breeze!)]:</strong>
+                        영원한 달바람을 일으켜 적의 움직임을 느리게 하고 아군에게 지속적인 회복을 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.91 -->
+            <article class="card">
+                <img src="91_MoonlightArchive_문라이트아카이브.png" alt="문라이트아카이브"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.91 · 달의 모든 기록을 보관하는 달토끼</span>
+                    <h2 class="card-title">문라이트 아카이브 (Moonlight Archive)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 지혜롭고 침착하며, 모든 달의 역사를 기억하는
+                            기록자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 기록, 고요한 도서관, 별의 이야기</li>
+                        <li><strong>싫어하는 것:</strong> 기록이 지워지는 것, 거짓된 역사, 혼란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [아카이브 리콜! (Archive Recall!)]:</strong>
+                        달의 기록을 소환해 과거의 힘을 빌려 아군을 강화하고 적의 약점을 드러냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.92 -->
+            <article class="card">
+                <img src="92_StarseedHarvester_스타시드하베스터.png" alt="스타시드하베스터"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.92 · 별의 씨앗을 거두는 달토끼</span>
+                    <h2 class="card-title">스타시드 하베스터 (Starseed Harvester)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 풍요롭고 따뜻하며, 별의 씨앗을 돌보는 수확자</li>
+                        <li><strong>좋아하는 것:</strong> 별의 씨앗, 풍성한 수확, 따뜻한 별빛</li>
+                        <li><strong>싫어하는 것:</strong> 시든 씨앗, 낭비되는 별빛, 가뭄</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타시드 하베스트! (Starseed Harvest!)]:</strong>
+                        별의 씨앗을 수확해 강력한 별빛 에너지로 적을 공격하고 아군을 치유합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.93 -->
+            <article class="card">
+                <img src="93_LunaMirror_루나미러.png" alt="루나미러" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.93 · 달의 진실을 비추는 거울 달토끼</span>
+                    <h2 class="card-title">루나 미러 (Luna Mirror)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 맑고 정직하며, 진실을 비추는 거울 같은 존재</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 달빛, 진실된 반영, 순수한 마음</li>
+                        <li><strong>싫어하는 것:</strong> 거짓된 모습, 흐려진 거울, 왜곡</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [미러 리플렉트! (Mirror Reflect!)]:</strong>
+                        달의 거울로 적의 공격을 반사하고 진실을 드러내 약점을 공격합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.94 -->
+            <article class="card">
+                <img src="94_CosmicWeave_코스믹위브.png" alt="코스믹위브"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.94 · 우주의 실을 엮는 달토끼</span>
+                    <h2 class="card-title">코스믹 위브 (Cosmic Weave)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 섬세하고 신비로우며, 운명의 실을 엮는 직조자</li>
+                        <li><strong>좋아하는 것:</strong> 운명의 실, 아름다운 직조, 연결된 별</li>
+                        <li><strong>싫어하는 것:</strong> 끊어진 실, 꼬인 운명, 파괴된 직조</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코스믹 위브! (Cosmic Weave!)]:</strong>
+                        우주의 실을 엮어 적의 움직임을 구속하고 아군에게 운명의 보호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.95 -->
+            <article class="card">
+                <img src="95_MoonTideKeeper_문타이드키퍼.png" alt="문타이드키퍼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.95 · 달의 조수를 다스리는 달토끼</span>
+                    <h2 class="card-title">문 타이드 키퍼 (Moon Tide Keeper)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 차분하고 유연하며, 조수의 흐름을 다스리는
+                            지배자</li>
+                        <li><strong>좋아하는 것:</strong> 달의 조수, 부드러운 파도, 흐름의 조화</li>
+                        <li><strong>싫어하는 것:</strong> 거친 파도, 조수의 역류, 정체</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [타이드 컨트롤! (Tide Control!)]:</strong>
+                        달의 조수를 조종해 적의 움직임을 방해하고 아군에게 흐름의 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.96 -->
+            <article class="card">
+                <img src="96_EclipseOracle_이클립스오라클.png" alt="이클립스오라클"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.96 · 월식의 예언을 전하는 달토끼</span>
+                    <h2 class="card-title">이클립스 오라클 (Eclipse Oracle)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 예언적이며, 월식의 미래를 보는 오라클</li>
+                        <li><strong>좋아하는 것:</strong> 월식의 예언, 붉은 달, 운명의 계시</li>
+                        <li><strong>싫어하는 것:</strong> 예언이 무시되는 것, 흐려진 시야, 거짓
+                            예언</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오라클 비전! (Oracle Vision!)]:</strong>
+                        월식의 예언을 선포해 적의 다음 행동을 예측하고 강력한 예언의 공격을 가합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.97 -->
+            <article class="card">
+                <img src="97_GalaxyBloom_갤럭시블룸.png" alt="갤럭시블룸"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.97 · 은하에 꽃을 피우는 달토끼</span>
+                    <h2 class="card-title">갤럭시 블룸 (Galaxy Bloom)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 아름답고 생명력이 넘치며, 은하에 꽃을 피우는
+                            수호자</li>
+                        <li><strong>좋아하는 것:</strong> 은하의 꽃, 피어나는 별, 생명의 빛</li>
+                        <li><strong>싫어하는 것:</strong> 시든 은하, 생명 없는 공간, 파괴</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [갤럭시 블룸! (Galaxy Bloom!)]:</strong>
+                        은하의 꽃을 피워 강력한 별빛 폭발을 일으키고 아군에게 생명 에너지를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.98 -->
+            <article class="card">
+                <img src="98_ShadowMoonDancer_섀도우문댄서.png" alt="섀도우문댄서"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.98 · 달그림자 속에서 춤추는 달토끼</span>
+                    <h2 class="card-title">섀도우 문 댄서 (Shadow Moon Dancer)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 우아하고 신비로우며, 그림자 속에서 춤추는 댄서</li>
+                        <li><strong>좋아하는 것:</strong> 달그림자 춤, 고요한 밤, 우아한 움직임</li>
+                        <li><strong>싫어하는 것:</strong> 그림자를 밝히는 빛, 거친 움직임, 소란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [섀도우 댄스! (Shadow Dance!)]:</strong>
+                        달그림자 속에서 춤을 춰 적의 시야를 가리고 아군에게 회피와 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.99 -->
+            <article class="card">
+                <img src="99_EternalMoonGate_이터널문게이트.png" alt="이터널문게이트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.99 · 영원한 달의 문을 지키는 달토끼</span>
+                    <h2 class="card-title">이터널 문 게이트 (Eternal Moon Gate)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 엄숙하고 단호하며, 차원의 문을 지키는 문지기</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 문, 차원의 균형, 성스러운 경계</li>
+                        <li><strong>싫어하는 것:</strong> 문을 강제로 여는 자, 차원의 균열,
+                            침입</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [게이트 실! (Gate Seal!)]:</strong>
+                        영원한 달의 문을 봉인해 적을 가두고 아군에게 차원의 보호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.100 -->
+            <article class="card">
+                <img src="100_PrimeLuna_프라임루나.png" alt="프라임루나" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.100 · 모든 달의 근원을 상징하는 달토끼</span>
+                    <h2 class="card-title">프라임 루나 (Prime Luna)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 장엄하고 초월적이며, 모든 달의 근원을 상징하는
+                            존재</li>
+                        <li><strong>좋아하는 것:</strong> 달의 근원, 영원한 빛, 모든 달의 조화</li>
+                        <li><strong>싫어하는 것:</strong> 근원을 더럽히는 것, 달의 단절, 혼돈</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [프라임 루나! (Prime Luna!)]:</strong>
+                        모든 달의 근원 힘을 해방해 강력한 달빛 폭발을 일으키고 아군 전체를 강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.101 -->
+            <article class="card">
+                <img src="101_MoonSage_문세이지.png" alt="문세이지" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.101 · 달의 지혜를 전하는 달토끼</span>
+                    <h2 class="card-title">문 세이지 (Moon Sage)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 차분하고 통찰력 있으며, 고요한 지혜를 전하는
+                            현자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 아래의 고요, 깊은 통찰, 오래된
+                            기록</li>
+                        <li><strong>싫어하는 것:</strong> 혼란스러운 소음, 얕은 지식, 거짓된
+                            지혜</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [세이지 인사이트! (Sage Insight!)]:</strong>
+                        달의 지혜를 펼쳐 적의 약점을 간파하고 아군에게 통찰의 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.102 -->
+            <article class="card">
+                <img src="102_StarForge_스타포지.png" alt="스타포지" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.102 · 별의 빛을 벼리는 달토끼</span>
+                    <h2 class="card-title">스타 포지 (Star Forge)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 열정적이고 창의적이며, 별을 벼리는 제작자</li>
+                        <li><strong>좋아하는 것:</strong> 불꽃 같은 열기, 별의 탄생, 창작의
+                            순간</li>
+                        <li><strong>싫어하는 것:</strong> 식어버린 열정, 실패한 단조, 정체</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타 포지! (Star Forge!)]:</strong>
+                        별의 빛을 벼려 강력한 공격 무기를 만들어내고 아군을 강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.103 -->
+            <article class="card">
+                <img src="103_LunaSilk_루나실크.png" alt="루나실크" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.103 · 달빛 비단을 짜는 달토끼</span>
+                    <h2 class="card-title">루나 실크 (Luna Silk)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 우아하고 섬세하며, 달빛 비단을 짜는 직조자</li>
+                        <li><strong>좋아하는 것:</strong> 부드러운 비단, 우아한 직조, 달빛 아래의
+                            흐름</li>
+                        <li><strong>싫어하는 것:</strong> 거친 실, 깨진 비단, 거친 움직임</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [루나 실크! (Luna Silk!)]:</strong>
+                        달빛 비단을 엮어 적을 구속하고 아군에게 우아한 보호막을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.104 -->
+            <article class="card">
+                <img src="104_CosmicGuardian_코스믹가디언.png" alt="코스믹가디언"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.104 · 우주의 경계를 지키는 달토끼</span>
+                    <h2 class="card-title">코스믹 가디언 (Cosmic Guardian)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 단호하고 성스러우며, 우주의 경계를 지키는
+                            수호자</li>
+                        <li><strong>좋아하는 것:</strong> 단단한 경계, 성스러운 수호, 균형의
+                            질서</li>
+                        <li><strong>싫어하는 것:</strong> 경계를 넘는 침입, 혼돈, 무너진 균형</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [가디언 실! (Guardian Seal!)]:</strong>
+                        우주의 경계를 봉인해 적을 가두고 아군에게 강력한 수호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.105 -->
+            <article class="card">
+                <img src="105_MoonBloom_문블룸.png" alt="문블룸" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.105 · 달빛 아래 피어나는 달토끼</span>
+                    <h2 class="card-title">문 블룸 (Moon Bloom)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 따뜻하고 생명력이 넘치며, 달빛에 꽃을 피우는
+                            수호자</li>
+                        <li><strong>좋아하는 것:</strong> 피어나는 꽃, 따뜻한 달빛, 생명의 향기</li>
+                        <li><strong>싫어하는 것:</strong> 시든 꽃, 차가운 어둠, 생명 없는 공간</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [문 블룸! (Moon Bloom!)]:</strong>
+                        달빛 꽃을 피워 적을 감싸고 아군에게 생명 에너지와 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.106 -->
+            <article class="card">
+                <img src="106_EclipseDancer_이클립스댄서.png" alt="이클립스댄서"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.106 · 월식의 그림자로 춤추는 달토끼</span>
+                    <h2 class="card-title">이클립스 댄서 (Eclipse Dancer)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 강렬하며, 월식의 그림자로 춤추는 댄서</li>
+                        <li><strong>좋아하는 것:</strong> 월식의 붉은 달, 강렬한 춤, 그림자 속
+                            움직임</li>
+                        <li><strong>싫어하는 것:</strong> 밝은 빛, 멈춘 춤, 소란스러운 분위기</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이클립스 댄스! (Eclipse Dance!)]:</strong>
+                        월식의 그림자로 춤을 춰 적의 시야를 가리고 강력한 회피와 공격을 동시에 수행합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.107 -->
+            <article class="card">
+                <img src="107_TideWeaver_타이드위버.png" alt="타이드위버"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.107 · 달의 조수를 엮는 달토끼</span>
+                    <h2 class="card-title">타이드 위버 (Tide Weaver)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 유연하고 조화로우며, 달의 조수를 엮는 직조자</li>
+                        <li><strong>좋아하는 것:</strong> 부드러운 파도, 흐름의 조화, 청량한
+                            조수</li>
+                        <li><strong>싫어하는 것:</strong> 거친 파도, 끊어진 흐름, 정체된 물</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [타이드 위브! (Tide Weave!)]:</strong>
+                        달의 조수를 엮어 적의 움직임을 방해하고 아군에게 흐름의 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.108 -->
+            <article class="card">
+                <img src="108_PrimeSeed_프라임시드.png" alt="프라임시드" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.108 · 모든 별의 근원 씨앗을 품은 달토끼</span>
+                    <h2 class="card-title">프라임 시드 (Prime Seed)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 풍요롭고 근원적이며, 생명의 씨앗을 품은 파종자</li>
+                        <li><strong>좋아하는 것:</strong> 생명의 씨앗, 풍성한 수확, 근원의 빛</li>
+                        <li><strong>싫어하는 것:</strong> 시든 씨앗, 낭비되는 생명, 가뭄</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [프라임 시드! (Prime Seed!)]:</strong>
+                        근원의 씨앗을 뿌려 강력한 생명 에너지를 폭발시키고 아군을 치유·강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.109 -->
+            <article class="card">
+                <img src="109_ShadowMirror_섀도우미러.png" alt="섀도우미러"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.109 · 달그림자를 비추는 달토끼</span>
+                    <h2 class="card-title">섀도우 미러 (Shadow Mirror)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 진실되며, 달그림자를 비추는 거울 같은
+                            존재</li>
+                        <li><strong>좋아하는 것:</strong> 고요한 그림자, 진실된 반영, 맑은 거울</li>
+                        <li><strong>싫어하는 것:</strong> 왜곡된 모습, 흐려진 그림자, 거짓</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [섀도우 리플렉트! (Shadow Reflect!)]:</strong>
+                        달그림자의 거울로 적의 공격을 반사하고 진실을 드러내 약점을 공격합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.110 -->
+            <article class="card">
+                <img src="110_EternalHarvest_이터널하베스트.png" alt="이터널하베스트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.110 · 영원한 달빛 수확을 거두는 달토끼</span>
+                    <h2 class="card-title">이터널 하베스트 (Eternal Harvest)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 장엄하고 풍요로우며, 영원한 수확을 거두는
+                            수확자</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 풍요, 달빛 수확, 끝없는 결실</li>
+                        <li><strong>싫어하는 것:</strong> 낭비되는 풍요, 시든 수확, 단절</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이터널 하베스트! (Eternal Harvest!)]:</strong>
+                        영원한 달빛 수확을 거둬 강력한 풍요의 에너지를 해방하고 아군 전체를 강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.111 -->
+            <article class="card">
+                <img src="111_LunaOracle_루나오라클.png" alt="루나오라클"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.111 · 달의 예언을 전하는 달토끼</span>
+                    <h2 class="card-title">루나 오라클 (Luna Oracle)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 깊은 통찰을 지닌 예언자</li>
+                        <li><strong>좋아하는 것:</strong> 달의 예언, 고요한 밤, 깊은 통찰</li>
+                        <li><strong>싫어하는 것:</strong> 무시된 예언, 혼란스러운 소음, 거짓된
+                            계시</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오라클 비전! (Oracle Vision!)]:</strong>
+                        달의 예언을 펼쳐 적의 다음 행동을 예측하고 아군에게 통찰의 보호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.112 -->
+            <article class="card">
+                <img src="112_StarSailor_스타세일러.png" alt="스타세일러"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.112 · 별바다를 항해하는 달토끼</span>
+                    <h2 class="card-title">스타 세일러 (Star Sailor)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 자유롭고 모험적인 항해자</li>
+                        <li><strong>좋아하는 것:</strong> 별바다, 자유로운 항해, 별바람</li>
+                        <li><strong>싫어하는 것:</strong> 갇힌 공간, 멈춘 배, 어두운 바다</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타 세일! (Star Sail!)]:</strong>
+                        별바다를 항해하며 별빛의 바람을 일으켜 적을 밀어내고 아군에게 속도 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.113 -->
+            <article class="card">
+                <img src="113_AuroraWeaver_오로라위버.png" alt="오로라위버"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.113 · 오로라를 짜는 달토끼</span>
+                    <h2 class="card-title">오로라 위버 (Aurora Weaver)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 환상적이고 다채로운 직조자</li>
+                        <li><strong>좋아하는 것:</strong> 춤추는 오로라, 다채로운 빛, 극광의
+                            흐름</li>
+                        <li><strong>싫어하는 것:</strong> 빛을 가리는 폭설, 정지된 어둠, 단색의
+                            세계</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오로라 위브! (Aurora Weave!)]:</strong>
+                        오로라의 커튼을 짜 적의 시야를 가리고 아군에게 회복과 보호의 빛을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.114 -->
+            <article class="card">
+                <img src="114_NebulaPainter_네뷸라페인터.png" alt="네뷸라페인터"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.114 · 성운을 그리는 달토끼</span>
+                    <h2 class="card-title">네뷸라 페인터 (Nebula Painter)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 창의적이고 몽환적인 화가</li>
+                        <li><strong>좋아하는 것:</strong> 성운의 색채, 자유로운 붓질, 몽환적인
+                            우주</li>
+                        <li><strong>싫어하는 것:</strong> 무채색, 틀에 박힌 그림, 창작의 단절</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [네뷸라 브러시! (Nebula Brush!)]:</strong>
+                        성운의 색으로 그림을 그려 적을 환상 속에 가두고 아군에게 창의력 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.115 -->
+            <article class="card">
+                <img src="115_CometRunner_코멧러너.png" alt="코멧러너" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.115 · 혜성을 따라 달리는 달토끼</span>
+                    <h2 class="card-title">코멧 러너 (Comet Runner)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 빠르고 역동적인 주자</li>
+                        <li><strong>좋아하는 것:</strong> 혜성의 불꽃, 빠른 질주, 별의 궤적</li>
+                        <li><strong>싫어하는 것:</strong> 느린 움직임, 멈춘 혜성, 무거운 짐</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코멧 대시! (Comet Dash!)]:</strong>
+                        혜성을 따라 빛의 속도로 돌진해 적을 관통하고 아군에게 속도 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.116 -->
+            <article class="card">
+                <img src="116_GalaxyKeeper_갤럭시키퍼.png" alt="갤럭시키퍼"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.116 · 은하를 지키는 달토끼</span>
+                    <h2 class="card-title">갤럭시 키퍼 (Galaxy Keeper)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 웅장하고 단호한 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 은하의 경계, 성스러운 수호, 균형의
+                            질서</li>
+                        <li><strong>싫어하는 것:</strong> 은하를 침범하는 자, 혼돈, 무너진 균형</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [갤럭시 실! (Galaxy Seal!)]:</strong>
+                        은하의 경계를 봉인해 적을 가두고 아군에게 강력한 수호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.117 -->
+            <article class="card">
+                <img src="117_LunaVeil_루나베일.png" alt="루나베일" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.117 · 달빛 베일을 두르는 달토끼</span>
+                    <h2 class="card-title">루나 베일 (Luna Veil)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 우아한 은둔자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 베일, 고요한 은둔, 부드러운 흐름</li>
+                        <li><strong>싫어하는 것:</strong> 베일을 걷어내는 자, 거친 움직임, 소란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [루나 베일! (Luna Veil!)]:</strong>
+                        달빛 베일을 두르며 은신과 보호막을 동시에 생성하고 적을 혼란시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.118 -->
+            <article class="card">
+                <img src="118_StardustGatherer_스타더스트가더.png" alt="스타더스트가더"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.118 · 별가루를 모으는 달토끼</span>
+                    <h2 class="card-title">스타더스트 가더 (Stardust Gatherer)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 온화하고 섬세한 수집가</li>
+                        <li><strong>좋아하는 것:</strong> 반짝이는 별가루, 모으는 즐거움, 따뜻한
+                            별빛</li>
+                        <li><strong>싫어하는 것:</strong> 흩어지는 별가루, 낭비, 어두운 공허</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타더스트 가더! (Stardust Gather!)]:</strong>
+                        별가루를 모아 강력한 별빛 폭발을 일으키고 아군에게 회복과 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.119 -->
+            <article class="card">
+                <img src="119_MoonGarden_문가든.png" alt="문가든" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.119 · 달빛 정원을 가꾸는 달토끼</span>
+                    <h2 class="card-title">문 가든 (Moon Garden)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평화롭고 생명력 있는 정원사</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 꽃, 싱싱한 정원, 생명의 향기</li>
+                        <li><strong>싫어하는 것:</strong> 시든 식물, 파괴된 정원, 거친 바람</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [문 가든! (Moon Garden!)]:</strong>
+                        달빛 정원의 꽃을 피워 적을 감싸고 아군에게 생명 에너지와 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.120 -->
+            <article class="card">
+                <img src="120_EternalLight_이터널라이트.png" alt="이터널라이트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.120 · 영원한 빛을 품은 달토끼</span>
+                    <h2 class="card-title">이터널 라이트 (Eternal Light)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 밝고 희망적인 빛의 전달자</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 빛, 희망의 온기, 끝없는 밝음</li>
+                        <li><strong>싫어하는 것:</strong> 꺼져가는 빛, 절망, 어둠의 침범</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이터널 라이트! (Eternal Light!)]:</strong>
+                        영원한 빛을 해방해 강력한 빛 폭발을 일으키고 아군 전체를 강화·치유합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.121 -->
+            <article class="card">
+                <img src="121_LunaHarmony_루나하모니.png" alt="루나하모니"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.121 · 달빛의 화음을 조율하는 달토끼</span>
+                    <h2 class="card-title">루나 하모니 (Luna Harmony)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평화롭고 조화로운 조율자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 화음, 고요한 조율, 부드러운 선율</li>
+                        <li><strong>싫어하는 것:</strong> 불협화음, 거친 소음, 깨진 조화</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [하모니 웨이브! (Harmony Wave!)]:</strong>
+                        달빛 화음을 조율해 적을 진정시키고 아군에게 조화의 회복과 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.122 -->
+            <article class="card">
+                <img src="122_StarPortal_스타포탈.png" alt="스타포탈" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.122 · 별의 문을 여는 달토끼</span>
+                    <h2 class="card-title">스타 포탈 (Star Portal)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 초월적인 문지기</li>
+                        <li><strong>좋아하는 것:</strong> 별의 문, 차원의 경계, 초월의 빛</li>
+                        <li><strong>싫어하는 것:</strong> 닫힌 문, 차원의 균열, 강제 침입</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타 포탈! (Star Portal!)]:</strong>
+                        별의 문을 열어 적을 다른 차원으로 보내고 아군에게 차원의 보호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.123 -->
+            <article class="card">
+                <img src="123_MoonReflection_문리플렉션.png" alt="문리플렉션"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.123 · 달빛을 반사하는 달토끼</span>
+                    <h2 class="card-title">문 리플렉션 (Moon Reflection)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 맑고 정직한 반사자</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 반사, 진실된 빛, 고요한 거울</li>
+                        <li><strong>싫어하는 것:</strong> 왜곡된 반사, 거짓된 모습, 흐려진 빛</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [리플렉트 레이! (Reflect Ray!)]:</strong>
+                        달빛을 반사해 적의 공격을 되돌려보내고 진실을 드러냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.124 -->
+            <article class="card">
+                <img src="124_CosmicHarvest_코스믹하비스트.png" alt="코스믹하비스트"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.124 · 우주의 수확을 거두는 달토끼</span>
+                    <h2 class="card-title">코스믹 하비스트 (Cosmic Harvest)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 풍요롭고 장엄한 수확자</li>
+                        <li><strong>좋아하는 것:</strong> 우주 수확, 풍성한 결실, 별의 온기</li>
+                        <li><strong>싫어하는 것:</strong> 시든 수확, 낭비되는 풍요, 가뭄</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코스믹 하비스트! (Cosmic Harvest!)]:</strong>
+                        우주의 수확을 거둬 강력한 풍요 에너지를 해방하고 아군을 강화·치유합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.125 -->
+            <article class="card">
+                <img src="125_EclipseVeil_이클립스베일.png" alt="이클립스베일"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.125 · 월식의 베일을 두르는 달토끼</span>
+                    <h2 class="card-title">이클립스 베일 (Eclipse Veil)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 신비롭고 강렬한 은둔자</li>
+                        <li><strong>좋아하는 것:</strong> 월식 베일, 붉은 그림자, 고요한 은둔</li>
+                        <li><strong>싫어하는 것:</strong> 베일을 걷어내는 자, 밝은 빛, 소란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이클립스 베일! (Eclipse Veil!)]:</strong>
+                        월식의 베일을 두르며 은신과 강력한 보호막을 생성하고 적을 혼란시킵니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.126 -->
+            <article class="card">
+                <img src="126_StarWeave_스타위브.png" alt="스타위브" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.126 · 별의 실을 엮는 달토끼</span>
+                    <h2 class="card-title">스타 위브 (Star Weave)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 섬세하고 신비로운 직조자</li>
+                        <li><strong>좋아하는 것:</strong> 별의 실, 아름다운 직조, 빛나는 연결</li>
+                        <li><strong>싫어하는 것:</strong> 끊어진 실, 꼬인 운명, 파괴된 직조</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타 위브! (Star Weave!)]:</strong>
+                        별의 실을 엮어 적을 구속하고 아군에게 운명의 보호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.127 -->
+            <article class="card">
+                <img src="127_MoonOasis_문오아시스.png" alt="문오아시스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.127 · 달빛 오아시스를 지키는 달토끼</span>
+                    <h2 class="card-title">문 오아시스 (Moon Oasis)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평온하고 생명력 있는 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 오아시스, 청량한 물, 생명의 흐름</li>
+                        <li><strong>싫어하는 것:</strong> 마른 오아시스, 오염된 물, 거친 바람</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오아시스 웨이브! (Oasis Wave!)]:</strong>
+                        달빛 오아시스의 물을 일으켜 적을 정화하고 아군에게 지속 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.128 -->
+            <article class="card">
+                <img src="128_NebulaGuardian_네뷸라가디언.png" alt="네뷸라가디언"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.128 · 성운을 지키는 달토끼</span>
+                    <h2 class="card-title">네뷸라 가디언 (Nebula Guardian)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 웅장하고 신비로운 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 성운의 경계, 신비로운 빛, 우주의 질서</li>
+                        <li><strong>싫어하는 것:</strong> 성운을 침범하는 자, 혼돈, 무너진 균형</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [네뷸라 실! (Nebula Seal!)]:</strong>
+                        성운의 경계를 봉인해 적을 가두고 아군에게 강력한 수호를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.129 -->
+            <article class="card">
+                <img src="129_LunaSeed_루나시드.png" alt="루나시드" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.129 · 달의 씨앗을 품은 달토끼</span>
+                    <h2 class="card-title">루나 시드 (Luna Seed)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 풍요롭고 근원적인 파종자</li>
+                        <li><strong>좋아하는 것:</strong> 달의 씨앗, 생명의 발아, 따뜻한 달빛</li>
+                        <li><strong>싫어하는 것:</strong> 시든 씨앗, 낭비되는 생명, 가뭄</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [루나 시드! (Luna Seed!)]:</strong>
+                        달의 씨앗을 뿌려 생명 에너지를 폭발시키고 아군을 치유·강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.130 -->
+            <article class="card">
+                <img src="130_EternalStar_이터널스타.png" alt="이터널스타"
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.130 · 영원한 별을 품은 달토끼</span>
+                    <h2 class="card-title">이터널 스타 (Eternal Star)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 밝고 장엄한 빛의 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 별, 끝없는 빛, 희망의 온기</li>
+                        <li><strong>싫어하는 것:</strong> 꺼져가는 별, 절망, 어둠의 침범</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [이터널 스타! (Eternal Star!)]:</strong>
+                        영원한 별의 빛을 해방해 강력한 폭발을 일으키고 아군 전체를 강화·치유합니다.
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- NO.131 -->
+            <article class="card">
+                <img src="131_LunaEcho_루나에코.png" alt="루나에코" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.131 · 달의 메아리를 울리는 달토끼</span>
+                    <h2 class="card-title">루나 에코 (Luna Echo)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 잔잔하고 울림 있는 반향자</li>
+                        <li><strong>좋아하는 것:</strong> 달의 메아리, 고요한 울림, 부드러운 선율</li>
+                        <li><strong>싫어하는 것:</strong> 거친 소음, 끊긴 메아리, 혼란</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [에코 웨이브! (Echo Wave!)]:</strong>
+                        달의 메아리를 울려 적을 진정시키고 아군에게 회복과 버프를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.132 -->
+            <article class="card">
+                <img src="132_StarHarbor_스타하버.png" alt="스타하버" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.132 · 별의 항구를 지키는 달토끼</span>
+                    <h2 class="card-title">스타 하버 (Star Harbor)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 따뜻하고 안전한 안내자</li>
+                        <li><strong>좋아하는 것:</strong> 별의 항구, 안전한 안식, 따뜻한 빛</li>
+                        <li><strong>싫어하는 것:</strong> 닫힌 항구, 위험한 바다, 고립</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [하버 실! (Harbor Seal!)]:</strong>
+                        별의 항구를 열어 아군을 안전하게 보호하고 적을 밀어냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.133 -->
+            <article class="card">
+                <img src="133_AuroraGuardian_오로라가디언.png" alt="오로라가디언" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.133 · 오로라를 지키는 달토끼</span>
+                    <h2 class="card-title">오로라 가디언 (Aurora Guardian)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 환상적이고 다채로운 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 춤추는 오로라, 다채로운 빛, 성스러운 수호</li>
+                        <li><strong>싫어하는 것:</strong> 빛을 가리는 어둠, 단색의 세계, 침입</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오로라 실! (Aurora Seal!)]:</strong>
+                        오로라의 커튼을 펼쳐 적을 봉인하고 아군에게 보호와 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.134 -->
+            <article class="card">
+                <img src="134_CometSeed_코멧시드.png" alt="코멧시드" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.134 · 혜성의 씨앗을 품은 달토끼</span>
+                    <h2 class="card-title">코멧 시드 (Comet Seed)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 빠르고 생명력 있는 파종자</li>
+                        <li><strong>좋아하는 것:</strong> 혜성의 불꽃, 빠른 질주, 생명의 씨앗</li>
+                        <li><strong>싫어하는 것:</strong> 멈춘 혜성, 시든 씨앗, 느린 움직임</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [코멧 시드! (Comet Seed!)]:</strong>
+                        혜성의 씨앗을 뿌려 빠른 공격과 생명 에너지를 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.135 -->
+            <article class="card">
+                <img src="135_NebulaDancer_네뷸라댄서.png" alt="네뷸라댄서" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.135 · 성운 속에서 춤추는 달토끼</span>
+                    <h2 class="card-title">네뷸라 댄서 (Nebula Dancer)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 우아하고 몽환적인 댄서</li>
+                        <li><strong>좋아하는 것:</strong> 성운의 춤, 우아한 움직임, 몽환적인 빛</li>
+                        <li><strong>싫어하는 것:</strong> 거친 움직임, 소란, 멈춘 춤</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [네뷸라 댄스! (Nebula Dance!)]:</strong>
+                        성운 속에서 춤을 춰 적의 시야를 가리고 아군에게 회피와 버프를 줍니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.136 -->
+            <article class="card">
+                <img src="136_LunaForge_루나포지.png" alt="루나포지" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.136 · 달빛을 벼리는 달토끼</span>
+                    <h2 class="card-title">루나 포지 (Luna Forge)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 열정적이고 창의적인 제작자</li>
+                        <li><strong>좋아하는 것:</strong> 달빛 단조, 불꽃 같은 열기, 창작의 순간</li>
+                        <li><strong>싫어하는 것:</strong> 식어버린 열정, 실패한 단조, 정체</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [루나 포지! (Luna Forge!)]:</strong>
+                        달빛을 벼려 강력한 무기를 만들어내고 아군을 강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.137 -->
+            <article class="card">
+                <img src="137_StarMirror_스타미러.png" alt="스타미러" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.137 · 별빛을 반사하는 달토끼</span>
+                    <h2 class="card-title">스타 미러 (Star Mirror)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 맑고 정직한 반사자</li>
+                        <li><strong>좋아하는 것:</strong> 맑은 반사, 진실된 별빛, 고요한 거울</li>
+                        <li><strong>싫어하는 것:</strong> 왜곡된 반사, 거짓된 모습, 흐려진 빛</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [스타 리플렉트! (Star Reflect!)]:</strong>
+                        별빛을 반사해 적의 공격을 되돌려보내고 진실을 드러냅니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.138 -->
+            <article class="card">
+                <img src="138_EternalOasis_이터널오아시스.png" alt="이터널오아시스" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.138 · 영원한 오아시스를 지키는 달토끼</span>
+                    <h2 class="card-title">이터널 오아시스 (Eternal Oasis)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 평온하고 끝없는 수호자</li>
+                        <li><strong>좋아하는 것:</strong> 영원한 오아시스, 청량한 물, 생명의 흐름</li>
+                        <li><strong>싫어하는 것:</strong> 마른 오아시스, 오염된 물, 거친 바람</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [오아시스 웨이브! (Oasis Wave!)]:</strong>
+                        영원한 오아시스의 물을 일으켜 적을 정화하고 아군에게 지속 회복을 부여합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.139 -->
+            <article class="card">
+                <img src="139_GalaxySeed_갤럭시시드.png" alt="갤럭시시드" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.139 · 은하의 씨앗을 품은 달토끼</span>
+                    <h2 class="card-title">갤럭시 시드 (Galaxy Seed)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 풍요롭고 광대한 파종자</li>
+                        <li><strong>좋아하는 것:</strong> 은하의 씨앗, 광대한 생명, 따뜻한 별빛</li>
+                        <li><strong>싫어하는 것:</strong> 시든 씨앗, 낭비되는 생명, 가뭄</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [갤럭시 시드! (Galaxy Seed!)]:</strong>
+                        은하의 씨앗을 뿌려 강력한 생명 에너지를 폭발시키고 아군을 치유·강화합니다.
+                    </div>
+                </div>
+            </article>
+
+            <!-- NO.140 -->
+            <article class="card">
+                <img src="140_PrimeStar_프라임스타.png" alt="프라임스타" class="card-img">
+                <div class="card-body">
+                    <span class="badge">NO.140 · 모든 별의 근원을 품은 달토끼</span>
+                    <h2 class="card-title">프라임 스타 (Prime Star)</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 장엄하고 초월적인 빛의 근원</li>
+                        <li><strong>좋아하는 것:</strong> 모든 별의 근원, 끝없는 빛, 희망의 온기</li>
+                        <li><strong>싫어하는 것:</strong> 꺼져가는 별, 절망, 어둠의 침범</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [프라임 스타! (Prime Star!)]:</strong>
+                        모든 별의 근원 힘을 해방해 강력한 폭발을 일으키고 아군 전체를 강화·치유합니다.
+                    </div>
+                </div>
+            </article>
+
+                        <!-- "이거 지우고 여기에 ~ 부터 추가 예정"
+
+            
+
+            <!-- ===== 맨 마지막 남은 칸: More will be added... (크기 변화) ===== -->
+            <article class="card card-sm">
+                <img src="coming_soon.png" alt="More will be added..."
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">COMING SOON · 다음 시리즈</span>
+                    <h2 class="card-title">More will be added...</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 아직 정해지지 않은 미지의 존재</li>
+                        <li><strong>좋아하는 것:</strong> 새로운 테마</li>
+                        <li><strong>싫어하는 것:</strong> 아직 없음</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [To Be Announced]:</strong> 다음 시리즈가 공개되면 함께
+                        공개됩니다.
+                    </div>
+                </div>
+            </article>
+
+            <article class="card card-md">
+                <img src="coming_soon.png" alt="More will be added..."
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">COMING SOON · 준비 중</span>
+                    <h2 class="card-title">More will be added...</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 여러분의 아이디어를 기다리는 중</li>
+                        <li><strong>좋아하는 것:</strong> 새로운 색채와 소리</li>
+                        <li><strong>싫어하는 것:</strong> 공백</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [To Be Announced]:</strong> 81번부터 이어질 예정입니다.
+                    </div>
+                </div>
+            </article>
+
+            <article class="card card-md">
+                <img src="coming_soon.png" alt="More will be added..."
+                    class="card-img">
+                <div class="card-body">
+                    <span class="badge">COMING SOON · 준비 중</span>
+                    <h2 class="card-title">More will be added...</h2>
+                    <ul class="info-list">
+                        <li><strong>성격:</strong> 여러분의 아이디어를 기다리는 중</li>
+                        <li><strong>좋아하는 것:</strong> 새로운 색채와 소리</li>
+                        <li><strong>싫어하는 것:</strong> 공백</li>
+                    </ul>
+                    <div class="skill-box">
+                        <strong>필살기 [To Be Announced]:</strong> 81번부터 이어질 예정입니다.
+                    </div>
+                </div>
+            </article>
+
+        </main>
+
+    </body>
+</html>
